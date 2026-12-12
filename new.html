@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800&family=Archivo:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@500;600;700;800&family=Vazirmatn:wght@400;500;600;700&display=swap">
-<script>(function(){var L=null;try{L=new URLSearchParams(location.search).get("lang")}catch(e){}if(!L){try{L=localStorage.getItem("lang")}catch(e){}}if(!L){var n=(navigator.language||"").toLowerCase();L=/^ar/.test(n)?"ar":/^(ku|ckb|kmr)/.test(n)?"ku":"en"}if(["ku","en","ar"].indexOf(L)<0)L="en";window.__LANG=L;var h=document.documentElement;h.lang=L;h.dir=L==="en"?"ltr":"rtl";})();</script>
+<script>(function(){var L=null;try{L=new URLSearchParams(location.search).get("lang")}catch(e){}if(!L){try{L=localStorage.getItem("lang")}catch(e){}}if(!L){var n=(navigator.language||"").toLowerCase();L=/^ar/.test(n)?"ar":/^(ku|ckb|kmr)/.test(n)?"ku":/^de/.test(n)?"de":"en"}if(["ku","en","ar","de"].indexOf(L)<0)L="en";window.__LANG=L;var h=document.documentElement;h.lang=L;h.dir=(L==="en"||L==="de")?"ltr":"rtl";})();</script>
 <style>
 /* Black, brushed silver and the red swoosh from the ASP logo.
    All text, images and videos come from content.json – edit them in admin.html */
@@ -34,7 +34,11 @@
   --pad-r:max(20px,env(safe-area-inset-right,0px));
   color-scheme:dark;
 }
+@font-face{font-family:"NRT Bold";src:url("fonts/NRT-Bold.woff2") format("woff2");font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"UniMahan Bilal";src:url("fonts/UniMahan-Bilal.woff2") format("woff2");font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
 :root[dir="rtl"]{--display:"Noto Kufi Arabic","Vazirmatn",system-ui,sans-serif;--body:"Vazirmatn","Noto Kufi Arabic",system-ui,sans-serif}
+:root[lang="ku"]{--display:"NRT Bold","Saira","Noto Kufi Arabic",sans-serif;--body:"UniMahan Bilal","Archivo","Vazirmatn",sans-serif}
+.langsw button[lang="ku"]{font-family:"NRT Bold","Vazirmatn",sans-serif;font-weight:400}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:76px;background:var(--black)}
 body{margin:0;background:var(--black);color:var(--white);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -342,6 +346,7 @@ footer{border-top:1px solid #18181C;background:var(--black);padding-block:48px 2
 }
 @media (max-width:560px){
   .brand b{display:none}
+  .langsw button{padding:8px 7px}
   #talk{display:none}
   .info{grid-template-columns:1fr}
   .services,.cards,.cards.two{grid-template-columns:1fr}
@@ -364,7 +369,7 @@ footer{border-top:1px solid #18181C;background:var(--black);padding-block:48px 2
   <div class="wrap">
     <a class="brand" href="#home"><img src="img/asp-logo.webp" alt="ASP" width="54" height="34"><b id="brand-name">Poya Naji</b></a>
     <div class="links" id="links"></div>
-    <div class="langsw" id="langsw" role="group" aria-label="Language"><button type="button" lang="ku" data-lang="ku">کوردی</button><button type="button" lang="en" data-lang="en">EN</button><button type="button" lang="ar" data-lang="ar">عربي</button></div>
+    <div class="langsw" id="langsw" role="group" aria-label="Language"><button type="button" lang="ku" data-lang="ku">کوردی</button><button type="button" lang="en" data-lang="en">EN</button><button type="button" lang="ar" data-lang="ar">عربي</button><button type="button" lang="de" data-lang="de">DE</button></div>
     <a class="btn btn-red btn-sm" id="talk" href="#contact"></a>
     <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
   </div>
@@ -427,33 +432,33 @@ footer{border-top:1px solid #18181C;background:var(--black);padding-block:48px 2
   I.asp=I.globe;
   function ic(n,cls){return '<svg viewBox="0 0 24 24" aria-hidden="true"'+(cls?' class="'+cls+'"':'')+'>'+(I[n]||I.star)+'</svg>'}
   var UI={
-    hello:['Hello, I’m','سلاڤ، ئەزم','مرحبًا، أنا'],
-    nHome:['Home','سەرەکی','الرئيسية'],nAbout:['About','دەربارە','عنّي'],nServices:['Services','خزمەتگوزاری','الخدمات'],nWork:['Work','کار','الأعمال'],
-    nVideos:['Videos','ڤیدیۆ','الفيديو'],nSystems:['Systems','سیستەم','الأنظمة'],nContact:['Contact','پەیوەندی','تواصل'],
-    talk:['Let’s talk','دا باخڤین','لنتحدث'],viewWork:['View my work','کارێن من ببینە','شاهد أعمالي'],cv:['Download CV','داونلۆدا CV','تحميل السيرة الذاتية'],
-    findMe:['Find me on','من ل ڤێرێ ببینە','تجدني على'],
-    aboutK:['About me','دەربارەی من','عنّي'],name:['Name','ناڤ','الاسم'],exp:['Experience','ئەزموون','الخبرة'],phone:['Phone & WhatsApp','تەلەفۆن و واتسئەپ','الهاتف وواتساب'],
-    loc:['Location','جهـ','الموقع'],status:['Availability','بەردەستبوون','التوفر'],langs:['Languages','زمان','اللغات'],
-    servK:['What I do','ئەز چ دکەم','ماذا أقدّم'],toolsK:['Tools I use','ئەو پرۆگرامێن ئەز ب کار دئینم','الأدوات التي أستخدمها'],
-    lv1:['Basic','سەرەتایی','أساسي'],lv2:['Good','باش','جيد'],lv3:['Advanced','پێشکەفتی','متقدم'],
-    workK:['Selected work','کارێن هەلبژارتی','أعمال مختارة'],videoK:['Video work','کارێن ڤیدیۆ','أعمال الفيديو'],
-    aspK:['My own project','پرۆژێ من ب خۆ','مشروعي الخاص'],sysK:['Systems & websites','سیستەم و سایت','الأنظمة والمواقع'],how:['How it works','چاوا کار دکەت','كيف يعمل'],
-    visit:['Visit the site','سەرەدانا سایتی بکە','زيارة الموقع'],expK:['Experience','ئەزموون','الخبرة'],worked:['Where I have worked','جهێن من لێ کار کری','أين عملت'],
-    edu:['Education','خواندن','التعليم'],skills:['Skills','شیان','المهارات'],
-    contactK:['Let’s work together','دا پێکڤە کار بکەین','لنعمل معًا'],email:['Email','ئیمەیل','البريد الإلكتروني'],
-    copy:['Copy','کۆپی','نسخ'],copied:['Copied','کۆپی بوو','تم النسخ'],selectedTxt:['Selected','هەلبژارت','تم التحديد'],
-    formT:['Send me a message','نامەیەکێ بۆ من بنێرە','أرسل لي رسالة'],formP:['Your message opens in WhatsApp, ready to send.','نامەیا تە ل واتسئەپێ ڤەدبیت و ئامادەیە بۆ ناردنێ.','تُفتح رسالتك في واتساب جاهزة للإرسال.'],
-    yourName:['Your name','ناڤێ تە','اسمك'],yourMsg:['Your message','نامەیا تە','رسالتك'],sendWa:['Send on WhatsApp','ب واتسئەپێ بنێرە','أرسل عبر واتساب'],
-    hi:['Hello Poya, ','سلاڤ پۆیا، ','مرحبًا بويا، '],me:['I am ','ئەز ','أنا '],
-    quick:['Quick links','لینکێن کورت','روابط سريعة'],follow:['Follow me','من فۆلۆ بکە','تابعني'],
-    availT:['Available for freelance work','بەردەستم بۆ کارێ ئازاد','متاح للعمل الحر'],availS:['Let’s build something people remember.','دا تشتەکێ وەسا دروست بکەین خەلک ژبیر نەکەن.','لنصنع شيئًا لا يُنسى.'],
-    place:['Duhok, Kurdistan Region','دهۆک، هەرێما کوردستانێ','دهوك، إقليم كوردستان'],
-    close:['Close','گرتن','إغلاق'],open:['Open image','وێنەی ڤەکە','افتح الصورة'],
-    error:['The page could not load its content. Refresh to try again.','پەڕێ نەشیا ناڤەرۆکێ بار بکەت. پەڕێ نوو بکە (Refresh).','تعذّر تحميل المحتوى. حدّث الصفحة.']
+    hello:['Hello, I’m','سلاڤ، ئەزم','مرحبًا، أنا','Hallo, ich bin'],
+    nHome:['Home','سەرەکی','الرئيسية','Start'],nAbout:['About','دەربارە','عنّي','Über mich'],nServices:['Services','خزمەتگوزاری','الخدمات','Leistungen'],nWork:['Work','کار','الأعمال','Arbeiten'],
+    nVideos:['Videos','ڤیدیۆ','الفيديو','Videos'],nSystems:['Systems','سیستەم','الأنظمة','Systeme'],nContact:['Contact','پەیوەندی','تواصل','Kontakt'],
+    talk:['Let’s talk','دا باخڤین','لنتحدث','Kontakt aufnehmen'],viewWork:['View my work','کارێن من ببینە','شاهد أعمالي','Meine Arbeiten'],cv:['Download CV','داونلۆدا CV','تحميل السيرة الذاتية','Lebenslauf herunterladen'],
+    findMe:['Find me on','من ل ڤێرێ ببینە','تجدني على','Finde mich auf'],
+    aboutK:['About me','دەربارەی من','عنّي','Über mich'],name:['Name','ناڤ','الاسم','Name'],exp:['Experience','ئەزموون','الخبرة','Erfahrung'],phone:['Phone & WhatsApp','تەلەفۆن و واتسئەپ','الهاتف وواتساب','Telefon & WhatsApp'],
+    loc:['Location','جهـ','الموقع','Ort'],status:['Availability','بەردەستبوون','التوفر','Verfügbarkeit'],langs:['Languages','زمان','اللغات','Sprachen'],
+    servK:['What I do','ئەز چ دکەم','ماذا أقدّم','Was ich mache'],toolsK:['Tools I use','ئەو پرۆگرامێن ئەز ب کار دئینم','الأدوات التي أستخدمها','Programme, die ich nutze'],
+    lv1:['Basic','سەرەتایی','أساسي','Grundkenntnisse'],lv2:['Good','باش','جيد','Gut'],lv3:['Advanced','پێشکەفتی','متقدم','Fortgeschritten'],
+    workK:['Selected work','کارێن هەلبژارتی','أعمال مختارة','Ausgewählte Arbeiten'],videoK:['Video work','کارێن ڤیدیۆ','أعمال الفيديو','Videoarbeiten'],
+    aspK:['My own project','پرۆژێ من ب خۆ','مشروعي الخاص','Eigenes Projekt'],sysK:['Systems & websites','سیستەم و سایت','الأنظمة والمواقع','Systeme & Websites'],how:['How it works','چاوا کار دکەت','كيف يعمل','So funktioniert es'],
+    visit:['Visit the site','سەرەدانا سایتی بکە','زيارة الموقع','Website besuchen'],expK:['Experience','ئەزموون','الخبرة','Erfahrung'],worked:['Where I have worked','جهێن من لێ کار کری','أين عملت','Wo ich gearbeitet habe'],
+    edu:['Education','خواندن','التعليم','Ausbildung'],skills:['Skills','شیان','المهارات','Fähigkeiten'],
+    contactK:['Let’s work together','دا پێکڤە کار بکەین','لنعمل معًا','Lass uns zusammenarbeiten'],email:['Email','ئیمەیل','البريد الإلكتروني','E-Mail'],
+    copy:['Copy','کۆپی','نسخ','Kopieren'],copied:['Copied','کۆپی بوو','تم النسخ','Kopiert'],selectedTxt:['Selected','هەلبژارت','تم التحديد','Markiert'],
+    formT:['Send me a message','نامەیەکێ بۆ من بنێرە','أرسل لي رسالة','Schreib mir eine Nachricht'],formP:['Your message opens in WhatsApp, ready to send.','نامەیا تە ل واتسئەپێ ڤەدبیت و ئامادەیە بۆ ناردنێ.','تُفتح رسالتك في واتساب جاهزة للإرسال.','Deine Nachricht öffnet sich fertig in WhatsApp.'],
+    yourName:['Your name','ناڤێ تە','اسمك','Dein Name'],yourMsg:['Your message','نامەیا تە','رسالتك','Deine Nachricht'],sendWa:['Send on WhatsApp','ب واتسئەپێ بنێرە','أرسل عبر واتساب','Per WhatsApp senden'],
+    hi:['Hello Poya, ','سلاڤ پۆیا، ','مرحبًا بويا، ','Hallo Poya, '],me:['I am ','ئەز ','أنا ','ich bin '],
+    quick:['Quick links','لینکێن کورت','روابط سريعة','Schnellzugriff'],follow:['Follow me','من فۆلۆ بکە','تابعني','Folge mir'],
+    availT:['Available for freelance work','بەردەستم بۆ کارێ ئازاد','متاح للعمل الحر','Verfügbar für freie Aufträge'],availS:['Let’s build something people remember.','دا تشتەکێ وەسا دروست بکەین خەلک ژبیر نەکەن.','لنصنع شيئًا لا يُنسى.','Lass uns etwas schaffen, das in Erinnerung bleibt.'],
+    place:['Duhok, Kurdistan Region','دهۆک، هەرێما کوردستانێ','دهوك، إقليم كوردستان','Duhok, Region Kurdistan'],
+    close:['Close','گرتن','إغلاق','Schließen'],open:['Open image','وێنەی ڤەکە','افتح الصورة','Bild öffnen'],
+    error:['The page could not load its content. Refresh to try again.','پەڕێ نەشیا ناڤەرۆکێ بار بکەت. پەڕێ نوو بکە (Refresh).','تعذّر تحميل المحتوى. حدّث الصفحة.','Der Inhalt konnte nicht geladen werden. Lade die Seite neu.']
   };
-  function U(k){var r=UI[k];if(!r)return k;return r[LANG==='ku'?1:LANG==='ar'?2:0]}
-  function isL(v){return v&&typeof v==='object'&&!Array.isArray(v)&&('en' in v||'ku' in v||'ar' in v)&&Object.keys(v).every(function(k){return k==='en'||k==='ku'||k==='ar'})}
-  function loc(o){if(isL(o))return o[LANG]||o.en||o.ku||o.ar||'';if(Array.isArray(o))return o.map(loc);if(o&&typeof o==='object'){var r={};for(var k in o)r[k]=loc(o[k]);return r}return o}
+  function U(k){var r=UI[k];if(!r)return k;return r[LANG==='ku'?1:LANG==='ar'?2:LANG==='de'?3:0]||r[0]}
+  function isL(v){return v&&typeof v==='object'&&!Array.isArray(v)&&('en' in v||'ku' in v||'ar' in v||'de' in v)&&Object.keys(v).every(function(k){return k==='en'||k==='ku'||k==='ar'||k==='de'})}
+  function loc(o){if(isL(o))return o[LANG]||o.en||o.ku||o.ar||o.de||'';if(Array.isArray(o))return o.map(loc);if(o&&typeof o==='object'){var r={};for(var k in o)r[k]=loc(o[k]);return r}return o}
   function tags(l){l=(l||[]).filter(Boolean);return l.length?'<div class="tags">'+l.map(function(t){return '<span>'+esc(t)+'</span>'}).join('')+'</div>':''}
   function zoom(img,cls){if(!img||!img.src)return '';return '<button type="button" class="zoom '+(cls||'')+'" data-full="'+esc(img.src)+'" aria-label="'+U('open')+'"><img src="'+esc(img.src)+'" alt="'+esc(img.alt)+'" loading="lazy"></button>'}
   function vid(v){if(!v||!v.src)return '';return '<figure class="vid"><video controls playsinline preload="none"'+(v.poster?' poster="'+esc(v.poster)+'"':'')+' src="'+esc(v.src)+'"></video><figcaption>'+esc(v.title)+(v.duration?'<span>'+esc(v.duration)+'</span>':'')+'</figcaption></figure>'}
@@ -500,7 +505,7 @@ footer{border-top:1px solid #18181C;background:var(--black);padding-block:48px 2
     var langNames=(c.languages||[]).map(function(l){return l.name}).filter(Boolean);
     var info=[
       ['user',U('name'),p.name],
-      ['case',U('exp'),exp?exp.value+' '+exp.label:''],
+      ['case',U('exp'),exp?'<span class="ltr">'+esc(exp.value)+'</span> '+esc(exp.label):'',1],
       ['phone',U('phone'),k.phone?'<span class="ltr">'+esc(k.phone)+'</span>':'',1],
       ['pin',U('loc'),U('place')],
       ['check',U('status'),p.status],
@@ -643,7 +648,7 @@ footer{border-top:1px solid #18181C;background:var(--black);padding-block:48px 2
 
   // language
   var RAW=null;
-  function setLang(l){LANG=l;window.__LANG=l;var h=document.documentElement;h.lang=l;h.dir=l==='en'?'ltr':'rtl';try{localStorage.setItem('lang',l)}catch(e){}if(RAW)render(RAW)}
+  function setLang(l){LANG=l;window.__LANG=l;var h=document.documentElement;h.lang=l;h.dir=(l==='en'||l==='de')?'ltr':'rtl';try{localStorage.setItem('lang',l)}catch(e){}if(RAW)render(RAW)}
   $('langsw').addEventListener('click',function(e){var b=e.target.closest('[data-lang]');if(b&&b.dataset.lang!==LANG)setLang(b.dataset.lang)});
 
   // old links (#campaigns, #video, #web, #resume, #top) still land in the right place

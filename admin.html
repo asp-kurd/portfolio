@@ -176,7 +176,7 @@ var LONG={text:1,lede:1,intro:1,description:1};
 var LONGLIST={paragraphs:1,points:1};
 var MEDIA={src:1,poster:1,image:1,photo:1,cutout:1,background:1};
 var SOCIAL=['linkedin','instagram','facebook','tiktok','youtube','asp','link'];
-function L3(en){return {en:en||'',ku:'',ar:''}}
+function L3(en){return {en:en||'',ku:'',ar:'',de:''}}
 var T={
   'profile.facts':{value:'',label:L3()},
   'services.items':{title:L3(),text:L3()},
@@ -195,9 +195,9 @@ var T={
   'contact.socials':{type:'link',label:L3(),url:''}
 };
 var LANGARR={tags:1,skills:1,paragraphs:1,points:1};
-function isL(v){return v&&typeof v==='object'&&!Array.isArray(v)&&('en' in v||'ku' in v||'ar' in v)&&Object.keys(v).every(function(k){return k==='en'||k==='ku'||k==='ar'})}
-function sL(x){return isL(x)?(x.ku||x.en||x.ar||''):x}
-var LN=[['ku','کوردی','rtl'],['en','English','ltr'],['ar','عەرەبی','rtl']];
+function isL(v){return v&&typeof v==='object'&&!Array.isArray(v)&&('en' in v||'ku' in v||'ar' in v||'de' in v)&&Object.keys(v).every(function(k){return k==='en'||k==='ku'||k==='ar'||k==='de'})}
+function sL(x){return isL(x)?(x.ku||x.en||x.ar||x.de||''):x}
+var LN=[['ku','کوردی','rtl'],['en','English','ltr'],['ar','عەرەبی','rtl'],['de','Deutsch','ltr']];
 function langField(p,v,long){
   var box=el('div',{class:'lf'});
   LN.forEach(function(l){

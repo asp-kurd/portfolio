@@ -1,214 +1,569 @@
 {
   "site": {
-    "title": "Poya Naji – Marketing & Social Media, Duhok",
-    "description": "Marketing & Social Media Specialist at Family Mall Duhok. Campaigns, video, events and the ASP language app."
+    "title": {
+      "en": "Poya Naji – Marketing & Social Media, Duhok",
+      "ku": "پۆیا ناجی – مارکێتینگ و سۆشیال میدیا، دهۆک",
+      "ar": "بويا ناجي – التسويق ووسائل التواصل الاجتماعي، دهوك",
+      "de": "Poya Naji – Marketing & Social Media, Duhok"
+    },
+    "description": {
+      "en": "Marketing & Social Media Specialist at Family Mall Duhok. Campaigns, video, events and the ASP language app.",
+      "ku": "پسپۆرێ مارکێتینگ و سۆشیال میدیایێ ل فامیلی مۆل دهۆک. کامپەین، ڤیدیۆ، ئیڤێنت و ئەپێ فێربوونا زمانان ASP.",
+      "ar": "أخصائي تسويق ووسائل تواصل اجتماعي في فاميلي مول دهوك. حملات وفيديو وفعاليات وتطبيق ASP لتعلّم اللغات.",
+      "de": "Marketing- & Social-Media-Spezialist bei der Family Mall Duhok. Kampagnen, Videos, Events und die Sprach-App ASP."
+    }
   },
   "profile": {
     "name": "Poya Naji",
-    "eyebrow": "Marketing & Social Media Specialist · Duhok",
-    "lede": "Driving marketing impact through creativity and financial precision. I specialize in full-cycle campaign management, encompassing strategic planning, content design, video editing, and public speaking. Backed by a degree in accounting, I ensure every creative endeavor is tied to strict budget management and tangible results.",
+    "eyebrow": {
+      "en": "Marketing & Social Media Specialist · Duhok",
+      "ku": "پسپۆرێ مارکێتینگ و سۆشیال میدیایێ · دهۆک",
+      "ar": "أخصائي تسويق ووسائل التواصل الاجتماعي · دهوك",
+      "de": "Marketing- & Social-Media-Spezialist · Duhok"
+    },
+    "lede": {
+      "en": "Driving marketing impact through creativity and financial precision. I specialize in full-cycle campaign management, encompassing strategic planning, content design, video editing, and public speaking. Backed by a degree in accounting, I ensure every creative endeavor is tied to strict budget management and tangible results.",
+      "ku": "ئەز کارتێکرنا مارکێتینگێ ب داهێنان و هویربینیا دارایی بلند دکەم. پسپۆرم د بڕێڤەبرنا کامپەینان دا ژ سەری هەتا دوماهیێ: پلاندانان، دیزاینا ناڤەرۆکێ، مۆنتاژا ڤیدیۆیان و ئاخفتن ل بەرانبەر خەلکی. ب بڕوانامەیەکا ژمێریاریێ، ئەز پشتڕاست دکەم کو هەر کارەکێ داهێنەرانە ب بودجەیەکا ڕێکوپێک و ئەنجامێن بەرچاڤ ڤە گرێدای بیت.",
+      "ar": "أعزّز أثر التسويق بالإبداع والدقة المالية. أتخصص في إدارة الحملات من البداية إلى النهاية: التخطيط الاستراتيجي، وتصميم المحتوى، ومونتاج الفيديو، والتحدث أمام الجمهور. وبفضل شهادتي في المحاسبة، أحرص على أن يرتبط كل عمل إبداعي بإدارة دقيقة للميزانية ونتائج ملموسة.",
+      "de": "Ich verbinde Kreativität mit finanzieller Präzision, damit Marketing wirkt. Ich betreue Kampagnen von Anfang bis Ende: strategische Planung, Content-Design, Videoschnitt und Auftritte vor Publikum. Dank meines Abschlusses in Rechnungswesen ist jedes kreative Projekt an ein klares Budget und messbare Ergebnisse gebunden."
+    },
     "photo": "uploads/img-3054-mw3zf44h.jpeg",
     "background": "uploads/img-9987-mw2qohrq.jpeg",
-    "status": "Open to new projects",
+    "status": {
+      "en": "Open to new projects",
+      "ku": "ئامادەمە بۆ پرۆژەیێن نوو",
+      "ar": "متاح لمشاريع جديدة",
+      "de": "Offen für neue Projekte"
+    },
     "facts": [
       {
         "value": "3+",
-        "label": "years in marketing"
+        "label": {
+          "en": "years in marketing",
+          "ku": "سال ل مارکێتینگێ",
+          "ar": "سنوات في التسويق",
+          "de": "Jahre im Marketing"
+        }
       },
       {
-        "value": "11",
-        "label": "videos produced"
+        "value": "12",
+        "label": {
+          "en": "videos produced",
+          "ku": "ڤیدیۆیێن من دروست کرین",
+          "ar": "فيديوهات من إنتاجي",
+          "de": "produzierte Videos"
+        }
       },
       {
         "value": "4",
-        "label": "languages"
+        "label": {
+          "en": "languages",
+          "ku": "زمان",
+          "ar": "لغات",
+          "de": "Sprachen"
+        }
       },
       {
         "value": "B.Acc",
-        "label": "Nawroz University"
+        "label": {
+          "en": "Nawroz University",
+          "ku": "زانکۆیا نەورۆز",
+          "ar": "جامعة نوروز",
+          "de": "Nawroz-Universität"
+        }
       }
     ],
     "role": {
       "en": "Marketing & Social Media Specialist",
       "ku": "پسپۆرێ مارکێتینگ و سۆشیال میدیایێ",
-      "ar": "أخصائي تسويق ووسائل التواصل الاجتماعي"
+      "ar": "أخصائي تسويق ووسائل التواصل الاجتماعي",
+      "de": "Marketing- & Social-Media-Spezialist"
     },
     "tagline": {
       "en": "I plan campaigns, design the posts, edit the videos and host the events that bring people in.",
       "ku": "ئەز کامپەینان پلان دکەم، پۆستان دیزاین دکەم، ڤیدیۆیان مۆنتاژ دکەم و ئەو ئیڤێنتان پێشکێش دکەم یێن خەلکی دئینن.",
-      "ar": "أخطط للحملات، وأصمم المنشورات، وأحرر الفيديوهات، وأقدّم الفعاليات التي تجذب الناس."
+      "ar": "أخطط للحملات، وأصمم المنشورات، وأحرر الفيديوهات، وأقدّم الفعاليات التي تجذب الناس.",
+      "de": "Ich plane Kampagnen, gestalte die Posts, schneide die Videos und moderiere die Events, die Menschen anziehen."
     },
-    "cv": "files/Poya_Naji_CV.pdf",
+    "cv": {
+      "en": "files/Poya_Naji_CV_EN.pdf",
+      "ku": "files/Poya_Naji_CV_KU.pdf",
+      "ar": "files/Poya_Naji_CV_AR.pdf",
+      "de": "files/Poya_Naji_CV_DE.pdf"
+    },
     "cutout": "img/poya-cutout.webp"
   },
   "about": {
     "title": {
       "en": "Creative work with a clear budget behind it.",
       "ku": "کارێ داهێنەرانە، ب بودجەیەکا ڕوون ل پشت.",
-      "ar": "عمل إبداعي تقف خلفه ميزانية واضحة."
+      "ar": "عمل إبداعي تقف خلفه ميزانية واضحة.",
+      "de": "Kreative Arbeit mit einem klaren Budget dahinter."
     }
   },
   "services": {
-    "title": "What I do",
+    "title": {
+      "en": "What I do",
+      "ku": "ئەز چ دکەم",
+      "ar": "ماذا أقدّم",
+      "de": "Was ich mache"
+    },
     "items": [
       {
-        "title": "Social media management",
-        "text": "Running brand accounts day to day: planning, posting, replies and growth."
+        "title": {
+          "en": "Social media management",
+          "ku": "بڕێڤەبرنا سۆشیال میدیایێ",
+          "ar": "إدارة وسائل التواصل الاجتماعي",
+          "de": "Social-Media-Management"
+        },
+        "text": {
+          "en": "Running brand accounts day to day: planning, posting, replies and growth.",
+          "ku": "بڕێڤەبرنا ئەکاونتێن براندان ڕۆژ ب ڕۆژ: پلاندانان، بەلاڤکرن، بەرسڤدان و گەشەپێدان.",
+          "ar": "إدارة حسابات العلامات التجارية يومًا بيوم: التخطيط والنشر والرد والنمو.",
+          "de": "Markenkonten im Alltag betreuen: Planung, Posts, Antworten und Wachstum."
+        }
       },
       {
-        "title": "Campaigns & design",
-        "text": "Promotions, contests and giveaways, from the idea to the final poster."
+        "title": {
+          "en": "Campaigns & design",
+          "ku": "کامپەین و دیزاین",
+          "ar": "الحملات والتصميم",
+          "de": "Kampagnen & Design"
+        },
+        "text": {
+          "en": "Promotions, contests and giveaways, from the idea to the final poster.",
+          "ku": "پرۆمۆشن، پێشبڕکێ و دیاری، ژ بیرۆکێ هەتا پۆستەرێ دوماهیێ.",
+          "ar": "عروض ومسابقات وجوائز، من الفكرة حتى الملصق النهائي.",
+          "de": "Aktionen, Gewinnspiele und Verlosungen – von der Idee bis zum fertigen Plakat."
+        }
       },
       {
-        "title": "Video production",
-        "text": "Filming and editing reels, promos and event coverage in vertical format."
+        "title": {
+          "en": "Video production",
+          "ku": "بەرهەمئینانا ڤیدیۆیان",
+          "ar": "إنتاج الفيديو",
+          "de": "Videoproduktion"
+        },
+        "text": {
+          "en": "Filming and editing reels, promos and event coverage in vertical format.",
+          "ku": "وێنەگرتن و مۆنتاژا ڕیلز، پرۆمۆ و ڤەگوهاستنا ئیڤێنتان ب شێوەیێ ستوونی.",
+          "ar": "تصوير ومونتاج الريلز والإعلانات وتغطية الفعاليات بصيغة عمودية.",
+          "de": "Drehen und Schneiden von Reels, Promos und Event-Videos im Hochformat."
+        }
       },
       {
-        "title": "Events & PR",
-        "text": "Hosting events on stage and building partnerships with sponsors."
+        "title": {
+          "en": "Events & PR",
+          "ku": "ئیڤێنت و پەیوەندیێن گشتی",
+          "ar": "الفعاليات والعلاقات العامة",
+          "de": "Events & PR"
+        },
+        "text": {
+          "en": "Hosting events on stage and building partnerships with sponsors.",
+          "ku": "پێشکێشکرنا ئیڤێنتان ل سەر شانۆیێ و دروستکرنا هەڤپشکیێ دگەل سپۆنسەران.",
+          "ar": "تقديم الفعاليات على المسرح وبناء الشراكات مع الرعاة.",
+          "de": "Moderation von Events auf der Bühne und Aufbau von Partnerschaften mit Sponsoren."
+        }
       }
     ]
   },
   "campaigns": {
-    "title": "Campaigns for Family Mall Duhok",
-    "intro": "Campaigns I planned and designed for the mall. Tap any image to see it full size.",
+    "title": {
+      "en": "Campaigns for Family Mall Duhok",
+      "ku": "کامپەینێن فامیلی مۆل دهۆک",
+      "ar": "حملات فاميلي مول دهوك",
+      "de": "Kampagnen für die Family Mall Duhok"
+    },
+    "intro": {
+      "en": "Campaigns I planned and designed for the mall. Tap any image to see it full size.",
+      "ku": "ئەو کامپەینێن من بۆ مۆلی پلان و دیزاین کرین. ل سەر هەر وێنەیەکی بدە دا ب مەزنی ببینی.",
+      "ar": "حملات خططتها وصممتها للمول. اضغط على أي صورة لعرضها بالحجم الكامل.",
+      "de": "Kampagnen, die ich für die Mall geplant und gestaltet habe. Tippe auf ein Bild, um es groß zu sehen."
+    },
     "items": [
       {
         "featured": true,
         "wide": false,
-        "eyebrow": "Featured campaign",
-        "title": "Weekly giveaway: \"هەر حەفتی و دیاری\"",
-        "text": "A weekly prize draw that gives shoppers a reason to come back every week. Every 25,000 IQD purchase earns a coupon for the draw, held each Thursday, with an iPhone Pro Max as the final grand prize.",
+        "eyebrow": {
+          "en": "Featured campaign",
+          "ku": "کامپەینا سەرەکی",
+          "ar": "الحملة الأبرز",
+          "de": "Hauptkampagne"
+        },
+        "title": {
+          "en": "Weekly giveaway: \"هەر حەفتی و دیاری\"",
+          "ku": "دیاریێن حەفتیانە: «هەر حەفتی و دیاری»",
+          "ar": "السحب الأسبوعي: «هەر حەفتی و دیاری»",
+          "de": "Wöchentliche Verlosung: „هەر حەفتی و دیاری“"
+        },
+        "text": {
+          "en": "A weekly prize draw that gives shoppers a reason to come back every week. Every 25,000 IQD purchase earns a coupon for the draw, held each Thursday, with an iPhone Pro Max as the final grand prize.",
+          "ku": "تیرۆپشکەکا حەفتیانە کو هۆکارەکێ ددەتە کڕیاران دا هەر حەفتی ڤەگەڕن. هەر کڕینەکا 25,000 دیناری کۆپۆنەکێ بۆ تیرۆپشکێ ددەت، کو هەر پێنجشەمبیەکێ دهێتە کرن، و خەلاتێ مەزن یێ حەفتیا دوماهیێ iPhone Pro Max ە.",
+          "ar": "سحب أسبوعي على الجوائز يمنح المتسوقين سببًا للعودة كل أسبوع. كل عملية شراء بقيمة 25,000 دينار تمنح قسيمة للسحب الذي يُجرى كل يوم خميس، والجائزة الكبرى في الأسبوع الأخير هي iPhone Pro Max.",
+          "de": "Eine wöchentliche Verlosung, die Kunden jede Woche einen Grund gibt wiederzukommen. Jeder Einkauf ab 25.000 IQD bringt einen Coupon für die Ziehung am Donnerstag; der Hauptpreis in der letzten Woche ist ein iPhone Pro Max."
+        },
         "highlight": "25,000 IQD",
         "details": [
           {
-            "label": "Draw",
-            "value": "Every Thursday"
+            "label": {
+              "en": "Draw",
+              "ku": "تیرۆپشک",
+              "ar": "السحب",
+              "de": "Ziehung"
+            },
+            "value": {
+              "en": "Every Thursday",
+              "ku": "هەر پێنجشەمبی",
+              "ar": "كل خميس",
+              "de": "Jeden Donnerstag"
+            }
           },
           {
-            "label": "Prizes",
-            "value": "iPhone · PS5 · ATV · Gold"
+            "label": {
+              "en": "Prizes",
+              "ku": "خەلات",
+              "ar": "الجوائز",
+              "de": "Preise"
+            },
+            "value": {
+              "en": "iPhone · PS5 · ATV · Gold",
+              "ku": "iPhone · PS5 · ATV · زێڕ",
+              "ar": "iPhone · PS5 · ATV · ذهب",
+              "de": "iPhone · PS5 · Quad · Gold"
+            }
           },
           {
-            "label": "Format",
-            "value": "4:5 social post, KU + AR"
+            "label": {
+              "en": "Format",
+              "ku": "فۆرمات",
+              "ar": "الصيغة",
+              "de": "Format"
+            },
+            "value": {
+              "en": "4:5 social post, KU + AR",
+              "ku": "پۆستێ 4:5، کوردی + عەرەبی",
+              "ar": "منشور 4:5، كردي + عربي",
+              "de": "4:5-Post, Kurdisch + Arabisch"
+            }
           }
         ],
         "images": [
           {
             "src": "img/weekly-giveaway.jpg",
-            "alt": "Weekly giveaway flyer with an iPhone, PlayStation 5, ATV and gold on a podium"
+            "alt": {
+              "en": "Weekly giveaway flyer with an iPhone, PlayStation 5, ATV and gold on a podium",
+              "ku": "فلایەرێ دیاریێن حەفتیانە، iPhone و PlayStation 5 و ATV و زێڕ ل سەر شانۆیەکێ",
+              "ar": "ملصق السحب الأسبوعي مع iPhone وPlayStation 5 ودراجة ATV وذهب على منصة",
+              "de": "Flyer der wöchentlichen Verlosung mit iPhone, PlayStation 5, Quad und Gold auf einem Podest"
+            }
           }
         ],
         "tags": [
-          "Campaign planning",
-          "Flyer design",
-          "Social media"
+          {
+            "en": "Campaign planning",
+            "ku": "پلاندانانا کامپەینان",
+            "ar": "تخطيط الحملات",
+            "de": "Kampagnenplanung"
+          },
+          {
+            "en": "Flyer design",
+            "ku": "دیزاینا فلایەری",
+            "ar": "تصميم الفلاير",
+            "de": "Flyer-Design"
+          },
+          {
+            "en": "Social media",
+            "ku": "سۆشیال میدیا",
+            "ar": "وسائل التواصل",
+            "de": "Social Media"
+          }
         ]
       },
       {
         "featured": false,
         "wide": true,
-        "eyebrow": "Anniversary campaign",
-        "title": "The mall's 11th anniversary",
-        "text": "Illustrated posters celebrating 11 years of the region's biggest shopping center, plus a 25,000 IQD gift voucher handed out during the celebration.",
+        "eyebrow": {
+          "en": "Anniversary campaign",
+          "ku": "کامپەینا سالیادێ",
+          "ar": "حملة الذكرى السنوية",
+          "de": "Jubiläumskampagne"
+        },
+        "title": {
+          "en": "The mall's 11th anniversary",
+          "ku": "سالیادا 11ێ یا مۆلی",
+          "ar": "الذكرى الحادية عشرة للمول",
+          "de": "11-jähriges Jubiläum der Mall"
+        },
+        "text": {
+          "en": "Illustrated posters celebrating 11 years of the region's biggest shopping center, plus a 25,000 IQD gift voucher handed out during the celebration.",
+          "ku": "پۆستەرێن وێنەکێشای بۆ ئاهەنگگێڕانا 11 سالیا مەزنترین ناڤەندا بازارکرنێ ل دەڤەرێ، دگەل ڤاوچەرەکێ دیاریێ یێ 25,000 دیناری کو د ئاهەنگێ دا هاتە بەلاڤکرن.",
+          "ar": "ملصقات مرسومة احتفالًا بمرور 11 عامًا على أكبر مركز تسوق في المنطقة، مع قسيمة هدية بقيمة 25,000 دينار وُزّعت خلال الاحتفال.",
+          "de": "Illustrierte Plakate zum 11-jährigen Bestehen des größten Einkaufszentrums der Region, dazu ein Geschenkgutschein über 25.000 IQD, der während der Feier verteilt wurde."
+        },
         "highlight": "",
         "details": [],
         "images": [
           {
             "src": "img/anniversary-11-family.jpg",
-            "alt": "Illustrated 11 years poster showing the mall with a smiling family carrying shopping bags"
+            "alt": {
+              "en": "Illustrated 11 years poster showing the mall with a smiling family carrying shopping bags",
+              "ku": "پۆستەرێ 11 سالیێ: مۆل و خێزانەکا کەیفخۆش ب جانتێن کڕینێ",
+              "ar": "ملصق مرسوم للذكرى الـ11 يُظهر المول وعائلة مبتهجة تحمل أكياس التسوق",
+              "de": "Illustriertes Plakat zum 11. Jubiläum mit der Mall und einer fröhlichen Familie mit Einkaufstüten"
+            }
           },
           {
             "src": "img/anniversary-11.jpg",
-            "alt": "Illustrated 11 years poster showing the mall from above"
+            "alt": {
+              "en": "Illustrated 11 years poster showing the mall from above",
+              "ku": "پۆستەرێ 11 سالیێ: مۆل ژ سەری ڤە",
+              "ar": "ملصق مرسوم للذكرى الـ11 يُظهر المول من الأعلى",
+              "de": "Illustriertes Plakat zum 11. Jubiläum mit der Mall von oben"
+            }
           }
         ],
         "tags": [
-          "Illustration direction",
-          "Brand campaign"
+          {
+            "en": "Illustration direction",
+            "ku": "ڕێنماییا وێنەکێشانێ",
+            "ar": "توجيه الرسوم",
+            "de": "Illustrationsregie"
+          },
+          {
+            "en": "Brand campaign",
+            "ku": "کامپەینا براندی",
+            "ar": "حملة العلامة التجارية",
+            "de": "Markenkampagne"
+          }
         ]
       },
       {
         "featured": false,
         "wide": false,
-        "eyebrow": "Information post",
-        "title": "Opening hours & location",
-        "text": "A clear post with the weekly opening hours and a map pin, so visitors know when to come and how to find the mall.",
+        "eyebrow": {
+          "en": "Information post",
+          "ku": "پۆستێ زانیاریان",
+          "ar": "منشور معلوماتي",
+          "de": "Info-Post"
+        },
+        "title": {
+          "en": "Opening hours & location",
+          "ku": "دەمێن ڤەکرنێ و جهـ",
+          "ar": "مواعيد العمل والموقع",
+          "de": "Öffnungszeiten & Standort"
+        },
+        "text": {
+          "en": "A clear post with the weekly opening hours and a map pin, so visitors know when to come and how to find the mall.",
+          "ku": "پۆستەکێ ڕوون ب دەمێن ڤەکرنێ یێن حەفتیێ و نیشانا جهی ل سەر نەخشەیێ، دا سەرەدانکەر بزانن کەنگی بهێن و چەوا مۆلی ببینن.",
+          "ar": "منشور واضح بمواعيد العمل الأسبوعية ودبوس على الخريطة، ليعرف الزوار متى يأتون وكيف يصلون إلى المول.",
+          "de": "Ein klarer Post mit den wöchentlichen Öffnungszeiten und einer Karten-Markierung, damit Besucher wissen, wann sie kommen und wie sie die Mall finden."
+        },
         "highlight": "",
         "details": [],
         "images": [
           {
             "src": "img/opening-hours.jpg",
-            "alt": "Opening hours post with an aerial photo of the mall and a map pin"
+            "alt": {
+              "en": "Opening hours post with an aerial photo of the mall and a map pin",
+              "ku": "پۆستێ دەمێن ڤەکرنێ دگەل وێنەیەکێ مۆلی ژ هەوای و نیشانا نەخشەیێ",
+              "ar": "منشور مواعيد العمل مع صورة جوية للمول ودبوس على الخريطة",
+              "de": "Post mit Öffnungszeiten, Luftbild der Mall und Karten-Markierung"
+            }
           }
         ],
         "tags": [
-          "Social post"
+          {
+            "en": "Social post",
+            "ku": "پۆستێ سۆشیال میدیایێ",
+            "ar": "منشور تواصل",
+            "de": "Social-Post"
+          }
         ]
       },
       {
         "featured": false,
         "wide": true,
-        "eyebrow": "Engagement contest",
-        "title": "El Clásico prediction contest",
-        "text": "Followers predicted the result of the big match for a chance to win a 25,000 IQD gift voucher, tying the mall to the biggest football moment of the season.",
+        "eyebrow": {
+          "en": "Engagement contest",
+          "ku": "پێشبڕکێیا بەشداریێ",
+          "ar": "مسابقة تفاعلية",
+          "de": "Mitmach-Gewinnspiel"
+        },
+        "title": {
+          "en": "El Clásico prediction contest",
+          "ku": "پێشبڕکێیا پێشبینیا یاریا کلاسیکۆیێ",
+          "ar": "مسابقة توقّع نتيجة الكلاسيكو",
+          "de": "Tippspiel zum El Clásico"
+        },
+        "text": {
+          "en": "Followers predicted the result of the big match for a chance to win a 25,000 IQD gift voucher, tying the mall to the biggest football moment of the season.",
+          "ku": "فۆلۆوەران ئەنجامێ یاریا مەزن پێشبینی دکر بۆ دەرفەتا بردنا ڤاوچەرەکێ دیاریێ یێ 25,000 دیناری، و ب ڤی ڕەنگی مۆل ب مەزنترین ساتا فوتبۆلێ یا وەرزی ڤە هاتە گرێدان.",
+          "ar": "توقّع المتابعون نتيجة المباراة الكبرى لفرصة الفوز بقسيمة هدية بقيمة 25,000 دينار، ما ربط المول بأكبر لحظة كروية في الموسم.",
+          "de": "Follower tippten das Ergebnis des großen Spiels und konnten einen Gutschein über 25.000 IQD gewinnen – so wurde die Mall Teil des größten Fußballmoments der Saison."
+        },
         "highlight": "",
         "details": [],
         "images": [
           {
             "src": "img/clasico-voucher.jpg",
-            "alt": "El Clásico prediction contest design with a 25,000 IQD gift voucher"
+            "alt": {
+              "en": "El Clásico prediction contest design with a 25,000 IQD gift voucher",
+              "ku": "دیزاینا پێشبڕکێیا پێشبینیا کلاسیکۆیێ دگەل ڤاوچەرەکێ دیاریێ یێ 25,000 دیناری",
+              "ar": "تصميم مسابقة توقّع الكلاسيكو مع قسيمة هدية بقيمة 25,000 دينار",
+              "de": "Design des Clásico-Tippspiels mit Gutschein über 25.000 IQD"
+            }
           }
         ],
         "tags": [
-          "Social contest",
-          "Engagement"
+          {
+            "en": "Social contest",
+            "ku": "پێشبڕکێیا سۆشیال میدیایێ",
+            "ar": "مسابقة على التواصل",
+            "de": "Social-Gewinnspiel"
+          },
+          {
+            "en": "Engagement",
+            "ku": "بەشداری",
+            "ar": "التفاعل",
+            "de": "Interaktion"
+          }
         ]
       },
       {
         "featured": false,
         "wide": false,
-        "eyebrow": "Print design",
-        "title": "Anniversary gift voucher",
-        "text": "A printed voucher with clear terms for shoppers: not exchangeable for cash and valid until a set date.",
+        "eyebrow": {
+          "en": "Print design",
+          "ku": "دیزاینا چاپێ",
+          "ar": "تصميم مطبوع",
+          "de": "Printdesign"
+        },
+        "title": {
+          "en": "Anniversary gift voucher",
+          "ku": "ڤاوچەرێ دیاریێ یێ سالیادێ",
+          "ar": "قسيمة هدية الذكرى السنوية",
+          "de": "Jubiläums-Geschenkgutschein"
+        },
+        "text": {
+          "en": "A printed voucher with clear terms for shoppers: not exchangeable for cash and valid until a set date.",
+          "ku": "ڤاوچەرەکێ چاپکری ب مەرجێن ڕوون بۆ کڕیاران: ب پارەیان ناهێتە گوهۆڕین و هەتا ڕۆژەکا دیارکری کار دکەت.",
+          "ar": "قسيمة مطبوعة بشروط واضحة للمتسوقين: لا تُستبدل نقدًا وصالحة حتى تاريخ محدد.",
+          "de": "Ein gedruckter Gutschein mit klaren Bedingungen: nicht gegen Bargeld eintauschbar und gültig bis zu einem festen Datum."
+        },
         "highlight": "",
         "details": [],
         "images": [
           {
             "src": "img/anniversary-voucher.jpg",
-            "alt": "11th anniversary 25,000 IQD gift voucher with usage notes"
+            "alt": {
+              "en": "11th anniversary 25,000 IQD gift voucher with usage notes",
+              "ku": "ڤاوچەرێ دیاریێ یێ 25,000 دیناری بۆ سالیادا 11ێ دگەل تێبینیێن بکارئینانێ",
+              "ar": "قسيمة هدية بقيمة 25,000 دينار للذكرى الـ11 مع ملاحظات الاستخدام",
+              "de": "Geschenkgutschein über 25.000 IQD zum 11. Jubiläum mit Nutzungshinweisen"
+            }
           }
         ],
         "tags": [
-          "Print",
-          "Voucher"
+          {
+            "en": "Print",
+            "ku": "چاپ",
+            "ar": "طباعة",
+            "de": "Druck"
+          },
+          {
+            "en": "Voucher",
+            "ku": "ڤاوچەر",
+            "ar": "قسيمة",
+            "de": "Gutschein"
+          }
         ]
       }
     ]
   },
   "videos": {
-    "title": "Reels and promo videos",
-    "intro": "Vertical videos I filmed and edited for Instagram, Facebook and TikTok. Tap a video to play it.",
+    "title": {
+      "en": "Reels and promo videos",
+      "ku": "ڕیلز و ڤیدیۆیێن پرۆمۆ",
+      "ar": "ريلز وفيديوهات ترويجية",
+      "de": "Reels und Promo-Videos"
+    },
+    "intro": {
+      "en": "Vertical videos I filmed and edited for Instagram, Facebook and TikTok. Tap a video to play it.",
+      "ku": "ڤیدیۆیێن ستوونی کو من بۆ ئینستاگرام، فەیسبووک و تیکتۆک وێنە گرتین و مۆنتاژ کرین. ل سەر ڤیدیۆیەکێ بدە دا لێ بدەت.",
+      "ar": "فيديوهات عمودية صوّرتها وحررتها لإنستغرام وفيسبوك وتيك توك. اضغط على أي فيديو لتشغيله.",
+      "de": "Hochformat-Videos, die ich für Instagram, Facebook und TikTok gedreht und geschnitten habe. Tippe auf ein Video, um es abzuspielen."
+    },
     "groups": [
       {
-        "title": "Brand promos",
-        "text": "Short brand films for the mall and its stores.",
+        "title": {
+          "en": "New Year campaign",
+          "ku": "کامپەینا سەری سالێ",
+          "ar": "حملة رأس السنة",
+          "de": "Neujahrskampagne"
+        },
+        "text": {
+          "en": "The mall's New Year lights, decorations and family activities.",
+          "ku": "ڕووناهی، خەملاندن و چالاکیێن خێزانی یێن سەری سالێ ل مۆلی.",
+          "ar": "أضواء رأس السنة وزينتها والأنشطة العائلية في المول.",
+          "de": "Neujahrsbeleuchtung, Dekoration und Familienaktionen in der Mall."
+        },
         "items": [
           {
-            "title": "Family Mall Duhok promo",
+            "title": {
+              "en": "New Year's Eve at the mall",
+              "ku": "شەڤا سەری سالێ ل مۆلی",
+              "ar": "ليلة رأس السنة في المول",
+              "de": "Silvester in der Mall"
+            },
+            "duration": "0:36",
+            "src": "media/v12.mp4",
+            "poster": "media/v12.jpg"
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Brand promos",
+          "ku": "پرۆمۆیێن براندی",
+          "ar": "إعلانات العلامة التجارية",
+          "de": "Marken-Promos"
+        },
+        "text": {
+          "en": "Short brand films for the mall and its stores.",
+          "ku": "فلیمێن کورتێن براندی بۆ مۆلی و دوکانێن وی.",
+          "ar": "أفلام قصيرة للعلامة التجارية للمول ومتاجره.",
+          "de": "Kurze Markenfilme für die Mall und ihre Geschäfte."
+        },
+        "items": [
+          {
+            "title": {
+              "en": "Family Mall Duhok promo",
+              "ku": "پرۆمۆیا فامیلی مۆل دهۆک",
+              "ar": "إعلان فاميلي مول دهوك",
+              "de": "Promo der Family Mall Duhok"
+            },
             "duration": "0:24",
             "src": "media/v02.mp4",
             "poster": "media/v02.jpg"
           },
           {
-            "title": "Store totem promo",
+            "title": {
+              "en": "Store totem promo",
+              "ku": "پرۆمۆیا تۆتەما دوکانان",
+              "ar": "إعلان لوحة المتاجر",
+              "de": "Promo für die Shop-Stele"
+            },
             "duration": "0:25",
             "src": "media/v03.mp4",
             "poster": "media/v03.jpg"
           },
           {
-            "title": "Store feature reel",
+            "title": {
+              "en": "Store feature reel",
+              "ku": "ڕیلا ناساندنا دوکانێ",
+              "ar": "ريل تعريفي بمتجر",
+              "de": "Shop-Vorstellung als Reel"
+            },
             "duration": "0:30",
             "src": "media/v08.mp4",
             "poster": "media/v08.jpg"
@@ -216,23 +571,48 @@
         ]
       },
       {
-        "title": "Halloween 2026 campaign",
-        "text": "A teaser, the main promo and a montage for the mall's Halloween Night.",
+        "title": {
+          "en": "Halloween 2026 campaign",
+          "ku": "کامپەینا هالۆوینێ 2026",
+          "ar": "حملة الهالوين 2026",
+          "de": "Halloween-Kampagne 2026"
+        },
+        "text": {
+          "en": "A teaser, the main promo and a montage for the mall's Halloween Night.",
+          "ku": "تیزەرەک، پرۆمۆیا سەرەکی و مۆنتاژەک بۆ شەڤا هالۆوینێ ل مۆلی.",
+          "ar": "إعلان تشويقي والإعلان الرئيسي ومونتاج لليلة الهالوين في المول.",
+          "de": "Ein Teaser, die Haupt-Promo und ein Zusammenschnitt für die Halloween-Nacht der Mall."
+        },
         "items": [
           {
-            "title": "Halloween teaser",
+            "title": {
+              "en": "Halloween teaser",
+              "ku": "تیزەرێ هالۆوینێ",
+              "ar": "تشويقي الهالوين",
+              "de": "Halloween-Teaser"
+            },
             "duration": "0:18",
             "src": "media/v04.mp4",
             "poster": "media/v04.jpg"
           },
           {
-            "title": "Halloween 2026 promo",
+            "title": {
+              "en": "Halloween 2026 promo",
+              "ku": "پرۆمۆیا هالۆوینێ 2026",
+              "ar": "إعلان الهالوين 2026",
+              "de": "Halloween-Promo 2026"
+            },
             "duration": "0:43",
             "src": "media/v05.mp4",
             "poster": "media/v05.jpg"
           },
           {
-            "title": "Halloween Night montage",
+            "title": {
+              "en": "Halloween Night montage",
+              "ku": "مۆنتاژا شەڤا هالۆوینێ",
+              "ar": "مونتاج ليلة الهالوين",
+              "de": "Zusammenschnitt der Halloween-Nacht"
+            },
             "duration": "0:46",
             "src": "media/v06.mp4",
             "poster": "media/v06.jpg"
@@ -240,17 +620,37 @@
         ]
       },
       {
-        "title": "Event coverage",
-        "text": "Coverage of visits and evening events at the mall.",
+        "title": {
+          "en": "Event coverage",
+          "ku": "ڤەگوهاستنا ئیڤێنتان",
+          "ar": "تغطية الفعاليات",
+          "de": "Event-Berichte"
+        },
+        "text": {
+          "en": "Coverage of visits and evening events at the mall.",
+          "ku": "ڤەگوهاستنا سەرەدانان و ئیڤێنتێن ئێڤاری ل مۆلی.",
+          "ar": "تغطية الزيارات والفعاليات المسائية في المول.",
+          "de": "Berichte über Besuche und Abendveranstaltungen in der Mall."
+        },
         "items": [
           {
-            "title": "Official visit",
+            "title": {
+              "en": "Official visit",
+              "ku": "سەرەدانا فەرمی",
+              "ar": "زيارة رسمية",
+              "de": "Offizieller Besuch"
+            },
             "duration": "0:51",
             "src": "media/v07.mp4",
             "poster": "media/v07.jpg"
           },
           {
-            "title": "Evening event",
+            "title": {
+              "en": "Evening event",
+              "ku": "ئیڤێنتا ئێڤاری",
+              "ar": "فعالية مسائية",
+              "de": "Abendveranstaltung"
+            },
             "duration": "0:16",
             "src": "media/v11.mp4",
             "poster": "media/v11.jpg"
@@ -260,141 +660,456 @@
     ]
   },
   "asp": {
-    "eyebrow": "Own project · Live now",
-    "title": "ASP: learn languages with your own voice",
+    "eyebrow": {
+      "en": "Own project · Live now",
+      "ku": "پرۆژێ من ب خۆ · نوکە بەردەستە",
+      "ar": "مشروعي الخاص · متاح الآن",
+      "de": "Eigenes Projekt · Jetzt online"
+    },
+    "title": {
+      "en": "ASP: learn languages with your own voice",
+      "ku": "ASP: زمانان ب دەنگێ خۆ فێر ببە",
+      "ar": "ASP: تعلّم اللغات بصوتك",
+      "de": "ASP: Sprachen mit der eigenen Stimme lernen"
+    },
     "paragraphs": [
-      "A language-learning app I built for Kurdish speakers. Learners practise German and English by speaking, with every lesson explained in Badini Kurdish, so they can study without a teacher. More languages are coming soon. It grew out of my own German study and my A1.1 self-study course book.",
-      "ASP is live on the web and works on any phone: open it and add it to the home screen like an app. I launched it on TikTok in November 2026."
+      {
+        "en": "A language-learning app I built for Kurdish speakers. Learners practise German and English by speaking, with every lesson explained in Badini Kurdish, so they can study without a teacher. More languages are coming soon. It grew out of my own German study and my A1.1 self-study course book.",
+        "ku": "ئەپەکێ فێربوونا زمانانە کو من بۆ ئاخفتنڤانێن کوردی دروست کریە. فێرخواز ب ئاخفتنێ مەشقا ئەلمانی و ئینگلیزی دکەن، و هەر وانەیەک ب کوردیا بادینی هاتیە ڕوونکرن، دا بشێن بێ مامۆستا بخوینن. ب زوویی زمانێن دی ژی دێ هێنە زێدەکرن. ئەڤ پرۆژە ژ خواندنا من یا زمانێ ئەلمانی و پەرتووکا من یا A1.1 بۆ خۆفێرکرنێ دەست پێ کر.",
+        "ar": "تطبيق لتعلّم اللغات بنيته للناطقين بالكردية. يتدرّب المتعلمون على الألمانية والإنجليزية بالتحدث، مع شرح كل درس بالكردية البادينية، ليتمكنوا من الدراسة دون معلم. ستُضاف لغات أخرى قريبًا. انطلق المشروع من دراستي للغة الألمانية ومن كتابي للتعلم الذاتي A1.1.",
+        "de": "Eine Sprachlern-App, die ich für Kurdischsprachige entwickelt habe. Lernende üben Deutsch und Englisch durch Sprechen, jede Lektion wird auf Badini-Kurdisch erklärt – so lernen sie auch ohne Lehrer. Weitere Sprachen folgen bald. Entstanden ist sie aus meinem eigenen Deutschlernen und meinem A1.1-Lehrbuch zum Selbststudium."
+      },
+      {
+        "en": "ASP is live on the web and works on any phone: open it and add it to the home screen like an app. I launched it on TikTok in November 2026.",
+        "ku": "ASP ل سەر وێبێ بەردەستە و ل سەر هەر مۆبایلەکێ کار دکەت: ڤەکە و وەک ئەپەکێ زێدە بکە سەر شاشا سەرەکی. من ل مەها نۆڤەمبەرا 2026 ل سەر تیکتۆکێ بەلاڤ کر.",
+        "ar": "ASP متاح على الويب ويعمل على أي هاتف: افتحه وأضفه إلى الشاشة الرئيسية كتطبيق. أطلقته على تيك توك في نوفمبر 2026.",
+        "de": "ASP ist online und läuft auf jedem Handy: einfach öffnen und wie eine App zum Startbildschirm hinzufügen. Gestartet habe ich sie im November 2026 auf TikTok."
+      }
     ],
     "image": "img/asp-app.jpg",
     "languages": [
-      "Kurdish (Badini)",
-      "Deutsch",
-      "English"
+      {
+        "en": "Kurdish (Badini)",
+        "ku": "کوردی (بادینی)",
+        "ar": "الكردية (البادينية)",
+        "de": "Kurdisch (Badini)"
+      },
+      {
+        "en": "Deutsch",
+        "ku": "ئەلمانی",
+        "ar": "الألمانية",
+        "de": "Deutsch"
+      },
+      {
+        "en": "English",
+        "ku": "ئینگلیزی",
+        "ar": "الإنجليزية",
+        "de": "Englisch"
+      }
     ],
     "link": "https://www.asp-poya.com",
-    "linkLabel": "Open ASP",
+    "linkLabel": {
+      "en": "Open ASP",
+      "ku": "ASP ڤەکە",
+      "ar": "افتح ASP",
+      "de": "ASP öffnen"
+    },
     "videos": [
       {
-        "title": "Trailer",
+        "title": {
+          "en": "Trailer",
+          "ku": "تریلەر",
+          "ar": "الإعلان",
+          "de": "Trailer"
+        },
         "duration": "0:39",
         "src": "media/v01.mp4",
         "poster": "media/v01.jpg"
       },
       {
-        "title": "Logo reveal",
+        "title": {
+          "en": "Logo reveal",
+          "ku": "دیارکرنا لۆگۆیێ",
+          "ar": "ظهور الشعار",
+          "de": "Logo-Animation"
+        },
         "duration": "0:08",
         "src": "media/v09.mp4",
         "poster": "media/v09.jpg"
       },
       {
-        "title": "Intro",
+        "title": {
+          "en": "Intro",
+          "ku": "دەستپێک",
+          "ar": "المقدمة",
+          "de": "Intro"
+        },
         "duration": "0:10",
         "src": "media/v10.mp4",
         "poster": "media/v10.jpg"
       }
     ],
     "tags": [
-      "App concept",
-      "Course design",
-      "Branding",
-      "Motion"
+      {
+        "en": "App concept",
+        "ku": "بیرۆکا ئەپی",
+        "ar": "فكرة التطبيق",
+        "de": "App-Konzept"
+      },
+      {
+        "en": "Course design",
+        "ku": "دیزاینا کۆرسێ",
+        "ar": "تصميم الدورة",
+        "de": "Kursdesign"
+      },
+      {
+        "en": "Branding",
+        "ku": "براندینگ",
+        "ar": "الهوية البصرية",
+        "de": "Branding"
+      },
+      {
+        "en": "Motion",
+        "ku": "موشن گرافیک",
+        "ar": "موشن جرافيك",
+        "de": "Motion Design"
+      }
     ]
   },
   "web": {
-    "title": "Systems & websites",
+    "title": {
+      "en": "Systems & websites",
+      "ku": "سیستەم و سایت",
+      "ar": "الأنظمة والمواقع",
+      "de": "Systeme & Websites"
+    },
     "items": [
       {
         "image": "",
-        "kind": "System · Family Mall Duhok",
-        "title": "Raffle campaign system",
-        "text": "A registration system for the mall's raffle campaigns that runs on several computers at once. Cashiers register each shopper's coupons and print them, while the main admin system controls all the data and exports reports to PDF, Excel and Word.",
+        "kind": {
+          "en": "System · Family Mall Duhok",
+          "ku": "سیستەم · فامیلی مۆل دهۆک",
+          "ar": "نظام · فاميلي مول دهوك",
+          "de": "System · Family Mall Duhok"
+        },
+        "title": {
+          "en": "Raffle campaign system",
+          "ku": "سیستەمێ کامپەینا تیرۆپشکێ",
+          "ar": "نظام حملة السحب",
+          "de": "System für Verlosungskampagnen"
+        },
+        "text": {
+          "en": "A registration system for the mall's raffle campaigns that runs on several computers at once. Cashiers register each shopper's coupons and print them, while the main admin system controls all the data and exports reports to PDF, Excel and Word.",
+          "ku": "سیستەمەکێ تۆمارکرنێ بۆ کامپەینێن تیرۆپشکێ یێن مۆلی، کو ل سەر چەند کۆمپیوتەران پێکڤە کار دکەت. کاشێر کۆپۆنێن هەر کڕیارەکی تۆمار دکەن و چاپ دکەن، و سیستەمێ سەرەکی یێ ئەدمینی کۆنترۆلا هەمی داتایان دکەت و ڕاپۆرتان دکەتە PDF و Excel و Word.",
+          "ar": "نظام تسجيل لحملات السحب في المول يعمل على عدة أجهزة كمبيوتر في وقت واحد. يسجّل الكاشير قسائم كل متسوق ويطبعها، بينما يتحكم نظام الإدارة الرئيسي بجميع البيانات ويصدّر التقارير إلى PDF وExcel وWord.",
+          "de": "Ein Registrierungssystem für die Verlosungen der Mall, das auf mehreren Computern gleichzeitig läuft. Kassierer erfassen und drucken die Coupons jedes Kunden, das zentrale Admin-System steuert alle Daten und exportiert Berichte als PDF, Excel und Word."
+        },
         "link": "",
-        "linkLabel": "Open the system",
+        "linkLabel": {
+          "en": "Open the system",
+          "ku": "سیستەمی ڤەکە",
+          "ar": "افتح النظام",
+          "de": "System öffnen"
+        },
         "tags": [
           "Google Apps Script",
-          "Multi-computer",
-          "Reports"
+          {
+            "en": "Multi-computer",
+            "ku": "چەند کۆمپیوتەر",
+            "ar": "عدة أجهزة",
+            "de": "Mehrere Computer"
+          },
+          {
+            "en": "Reports",
+            "ku": "ڕاپۆرت",
+            "ar": "التقارير",
+            "de": "Berichte"
+          }
         ]
       },
       {
         "image": "",
-        "kind": "Website · Family Mall Duhok",
-        "title": "Black Friday offers website",
-        "text": "A public offers page that shoppers open by scanning a QR code in the mall, with a private editor so I can update offers myself.",
+        "kind": {
+          "en": "Website · Family Mall Duhok",
+          "ku": "سایت · فامیلی مۆل دهۆک",
+          "ar": "موقع · فاميلي مول دهوك",
+          "de": "Website · Family Mall Duhok"
+        },
+        "title": {
+          "en": "Black Friday offers website",
+          "ku": "سایتێ ئۆفەرێن بلاک فرایدەی",
+          "ar": "موقع عروض الجمعة السوداء",
+          "de": "Black-Friday-Angebotsseite"
+        },
+        "text": {
+          "en": "A public offers page that shoppers open by scanning a QR code in the mall, with a private editor so I can update offers myself.",
+          "ku": "پەیجەکا گشتیا ئۆفەران کو کڕیار ب سکانکرنا QR کۆدەکی ل مۆلی ڤەدکەن، دگەل پەیجەکا تایبەت بۆ دەستکاریێ دا ئەز ب خۆ ئۆفەران نوو بکەم.",
+          "ar": "صفحة عروض عامة يفتحها المتسوقون بمسح رمز QR في المول، مع محرر خاص لأحدّث العروض بنفسي.",
+          "de": "Eine öffentliche Angebotsseite, die Kunden per QR-Code in der Mall öffnen, mit einem privaten Editor, damit ich die Angebote selbst aktualisieren kann."
+        },
         "link": "https://familymallduhok-offers.netlify.app",
-        "linkLabel": "Visit the site",
+        "linkLabel": {
+          "en": "Visit the site",
+          "ku": "سەرەدانا سایتی بکە",
+          "ar": "زيارة الموقع",
+          "de": "Website besuchen"
+        },
         "tags": [
-          "Web",
-          "QR campaign",
+          {
+            "en": "Web",
+            "ku": "وێب",
+            "ar": "ويب",
+            "de": "Web"
+          },
+          {
+            "en": "QR campaign",
+            "ku": "کامپەینا QR",
+            "ar": "حملة QR",
+            "de": "QR-Kampagne"
+          },
           "Netlify"
         ]
       },
       {
         "image": "",
-        "kind": "System · Family Mall Duhok",
-        "title": "New Year bazaar booth map",
-        "text": "An interactive map of every booth at the New Year bazaar across the ground, first and second floors. Each booth shows the tenant, shop name, phone and status (permit granted, booked or free), with rent tracked in dollars.",
+        "kind": {
+          "en": "System · Family Mall Duhok",
+          "ku": "سیستەم · فامیلی مۆل دهۆک",
+          "ar": "نظام · فاميلي مول دهوك",
+          "de": "System · Family Mall Duhok"
+        },
+        "title": {
+          "en": "New Year bazaar booth map",
+          "ku": "نەخشەیا دوکانێن بازارا سەری سالێ",
+          "ar": "خريطة أجنحة بازار رأس السنة",
+          "de": "Standplan des Neujahrsbasars"
+        },
+        "text": {
+          "en": "An interactive map of every booth at the New Year bazaar across the ground, first and second floors. Each booth shows the tenant, shop name, phone and status (permit granted, booked or free), with rent tracked in dollars.",
+          "ku": "نەخشەیەکا ئینتەراکتیڤ بۆ هەمی دوکانێن بازارا سەری سالێ ل نهۆما ئەردی، ئێکێ و دووێ. هەر دوکانەک ناڤێ کرێچی، ناڤێ دوکانێ، ژمارا تەلەفۆنێ و ڕەوشێ نیشان ددەت (مۆڵەت هاتیە دان، هاتیە گرتن یان ڤالایە)، و کرێ ب دۆلاران دهێتە تۆمارکرن.",
+          "ar": "خريطة تفاعلية لكل أجنحة بازار رأس السنة في الطابق الأرضي والأول والثاني. يعرض كل جناح المستأجر واسم المحل والهاتف والحالة (مُنح التصريح، أو محجوز، أو شاغر)، مع تتبّع الإيجار بالدولار.",
+          "de": "Ein interaktiver Plan aller Stände des Neujahrsbasars im Erdgeschoss, im ersten und im zweiten Stock. Jeder Stand zeigt Mieter, Shopname, Telefon und Status (genehmigt, gebucht oder frei), die Miete wird in Dollar erfasst."
+        },
         "link": "",
-        "linkLabel": "Open the map",
+        "linkLabel": {
+          "en": "Open the map",
+          "ku": "نەخشەیێ ڤەکە",
+          "ar": "افتح الخريطة",
+          "de": "Plan öffnen"
+        },
         "tags": [
-          "Interactive map",
-          "Booking",
-          "Events"
+          {
+            "en": "Interactive map",
+            "ku": "نەخشەیا ئینتەراکتیڤ",
+            "ar": "خريطة تفاعلية",
+            "de": "Interaktiver Plan"
+          },
+          {
+            "en": "Booking",
+            "ku": "گرتنا جهی",
+            "ar": "الحجز",
+            "de": "Buchung"
+          },
+          {
+            "en": "Events",
+            "ku": "ئیڤێنت",
+            "ar": "فعاليات",
+            "de": "Events"
+          }
         ]
       },
       {
         "image": "",
-        "kind": "Web tool",
-        "title": "Data organization website",
-        "text": "A web tool for collecting, sorting and managing records in one place, so information stays tidy and easy to find.",
+        "kind": {
+          "en": "Web tool",
+          "ku": "ئامیرێ وێبێ",
+          "ar": "أداة ويب",
+          "de": "Web-Tool"
+        },
+        "title": {
+          "en": "Data organization website",
+          "ku": "سایتێ ڕێکخستنا داتایان",
+          "ar": "موقع تنظيم البيانات",
+          "de": "Website zur Datenorganisation"
+        },
+        "text": {
+          "en": "A web tool for collecting, sorting and managing records in one place, so information stays tidy and easy to find.",
+          "ku": "ئامیرەکێ وێبێ بۆ کۆمکرن، ڕێزکرن و بڕێڤەبرنا تۆماران ل ئێک جهـ، دا زانیاری ڕێکخستی بن و ب ساناهی بهێنە دیتن.",
+          "ar": "أداة ويب لجمع السجلات وترتيبها وإدارتها في مكان واحد، لتبقى المعلومات منظمة وسهلة الوصول.",
+          "de": "Ein Web-Tool, um Datensätze an einem Ort zu sammeln, zu sortieren und zu verwalten – übersichtlich und leicht zu finden."
+        },
         "link": "",
-        "linkLabel": "Visit the site",
+        "linkLabel": {
+          "en": "Visit the site",
+          "ku": "سەرەدانا سایتی بکە",
+          "ar": "زيارة الموقع",
+          "de": "Website besuchen"
+        },
         "tags": [
-          "Web app",
-          "Data management"
+          {
+            "en": "Web app",
+            "ku": "ئەپێ وێبێ",
+            "ar": "تطبيق ويب",
+            "de": "Web-App"
+          },
+          {
+            "en": "Data management",
+            "ku": "بڕێڤەبرنا داتایان",
+            "ar": "إدارة البيانات",
+            "de": "Datenverwaltung"
+          }
         ]
       }
     ]
   },
   "experience": [
     {
-      "when": "2023 – Now",
-      "title": "Marketing & Social Media Specialist",
-      "where": "Family Mall · Duhok",
+      "when": {
+        "en": "2023 – Now",
+        "ku": "2023 – نوکە",
+        "ar": "2023 – الآن",
+        "de": "2023 – heute"
+      },
+      "title": {
+        "en": "Marketing & Social Media Specialist",
+        "ku": "پسپۆرێ مارکێتینگ و سۆشیال میدیایێ",
+        "ar": "أخصائي تسويق ووسائل التواصل الاجتماعي",
+        "de": "Marketing- & Social-Media-Spezialist"
+      },
+      "where": {
+        "en": "Family Mall · Duhok",
+        "ku": "فامیلی مۆل · دهۆک",
+        "ar": "فاميلي مول · دهوك",
+        "de": "Family Mall · Duhok"
+      },
       "points": [
-        "Manage the mall's social media and create content that grows brand visibility.",
-        "Handle public relations and build partnerships with sponsors.",
-        "Present and host mall events and promotional campaigns."
+        {
+          "en": "Manage the mall's social media and create content that grows brand visibility.",
+          "ku": "بڕێڤەبرنا سۆشیال میدیایا مۆلی و دروستکرنا ناڤەرۆکێ بۆ زێدەکرنا ناسینا براندی.",
+          "ar": "إدارة وسائل التواصل الاجتماعي للمول وصناعة محتوى يعزز حضور العلامة التجارية.",
+          "de": "Betreuung der Social-Media-Kanäle der Mall und Content, der die Marke sichtbarer macht."
+        },
+        {
+          "en": "Handle public relations and build partnerships with sponsors.",
+          "ku": "بڕێڤەبرنا پەیوەندیێن گشتی و دروستکرنا هەڤپشکیێ دگەل سپۆنسەران.",
+          "ar": "إدارة العلاقات العامة وبناء شراكات مع الرعاة.",
+          "de": "Öffentlichkeitsarbeit und Aufbau von Partnerschaften mit Sponsoren."
+        },
+        {
+          "en": "Present and host mall events and promotional campaigns.",
+          "ku": "پێشکێشکرنا ئیڤێنت و کامپەینێن پرۆمۆشنێ یێن مۆلی.",
+          "ar": "تقديم فعاليات المول وحملاته الترويجية.",
+          "de": "Moderation von Events und Werbekampagnen der Mall."
+        }
       ]
     },
     {
       "when": "2021 – 2023",
-      "title": "Accountant",
-      "where": "Pizza Palace · Duhok",
+      "title": {
+        "en": "Accountant",
+        "ku": "ژمێریار",
+        "ar": "محاسب",
+        "de": "Buchhalter"
+      },
+      "where": {
+        "en": "Pizza Palace · Duhok",
+        "ku": "پیتزا پالاس · دهۆک",
+        "ar": "بيتزا بالاس · دهوك",
+        "de": "Pizza Palace · Duhok"
+      },
       "points": [
-        "Managed daily transactions, bookkeeping and cash flow.",
-        "Prepared financial reports and tracked expenses against budget.",
-        "Worked with management to improve cost control."
+        {
+          "en": "Managed daily transactions, bookkeeping and cash flow.",
+          "ku": "بڕێڤەبرنا مامەلەیێن ڕۆژانە، تۆمارکرنا حسابان و هاتن و چوونا پارەی.",
+          "ar": "إدارة المعاملات اليومية ومسك الدفاتر والتدفق النقدي.",
+          "de": "Tägliche Buchungen, Buchhaltung und Cashflow verwaltet."
+        },
+        {
+          "en": "Prepared financial reports and tracked expenses against budget.",
+          "ku": "ئامادەکرنا ڕاپۆرتێن دارایی و چاودێریا خەرجیان ل گۆر بودجەیێ.",
+          "ar": "إعداد التقارير المالية ومتابعة المصاريف مقارنة بالميزانية.",
+          "de": "Finanzberichte erstellt und Ausgaben mit dem Budget abgeglichen."
+        },
+        {
+          "en": "Worked with management to improve cost control.",
+          "ku": "کارکرن دگەل ڕێڤەبەریێ بۆ باشترکرنا کۆنترۆلا خەرجیان.",
+          "ar": "العمل مع الإدارة لتحسين ضبط التكاليف.",
+          "de": "Mit der Geschäftsleitung an besserer Kostenkontrolle gearbeitet."
+        }
       ]
     }
   ],
   "education": [
     {
-      "title": "Bachelor's in Accounting",
-      "detail": "Nawroz University, Duhok · 2024"
+      "title": {
+        "en": "Bachelor's in Accounting",
+        "ku": "بەکالۆریۆس د ژمێریاریێ دا",
+        "ar": "بكالوريوس في المحاسبة",
+        "de": "Bachelor in Rechnungswesen"
+      },
+      "detail": {
+        "en": "Nawroz University, Duhok · 2024",
+        "ku": "زانکۆیا نەورۆز، دهۆک · 2024",
+        "ar": "جامعة نوروز، دهوك · 2024",
+        "de": "Nawroz-Universität, Duhok · 2024"
+      }
     }
   ],
   "skills": [
-    "Social media management",
-    "Campaign planning",
-    "Video editing",
-    "Poster design",
-    "Public relations",
-    "Public speaking",
-    "Negotiation",
-    "Financial accounting",
-    "Budgeting"
+    {
+      "en": "Social media management",
+      "ku": "بڕێڤەبرنا سۆشیال میدیایێ",
+      "ar": "إدارة وسائل التواصل الاجتماعي",
+      "de": "Social-Media-Management"
+    },
+    {
+      "en": "Campaign planning",
+      "ku": "پلاندانانا کامپەینان",
+      "ar": "تخطيط الحملات",
+      "de": "Kampagnenplanung"
+    },
+    {
+      "en": "Video editing",
+      "ku": "مۆنتاژا ڤیدیۆیان",
+      "ar": "مونتاج الفيديو",
+      "de": "Videoschnitt"
+    },
+    {
+      "en": "Poster design",
+      "ku": "دیزاینا پۆستەران",
+      "ar": "تصميم الملصقات",
+      "de": "Plakatdesign"
+    },
+    {
+      "en": "Public relations",
+      "ku": "پەیوەندیێن گشتی",
+      "ar": "العلاقات العامة",
+      "de": "Öffentlichkeitsarbeit"
+    },
+    {
+      "en": "Public speaking",
+      "ku": "ئاخفتن ل بەرانبەر خەلکی",
+      "ar": "التحدث أمام الجمهور",
+      "de": "Reden vor Publikum"
+    },
+    {
+      "en": "Negotiation",
+      "ku": "دانوستاندن",
+      "ar": "التفاوض",
+      "de": "Verhandlung"
+    },
+    {
+      "en": "Financial accounting",
+      "ku": "ژمێریاریا دارایی",
+      "ar": "المحاسبة المالية",
+      "de": "Finanzbuchhaltung"
+    },
+    {
+      "en": "Budgeting",
+      "ku": "بودجەدانان",
+      "ar": "إعداد الميزانية",
+      "de": "Budgetplanung"
+    }
   ],
   "tools": [
     {
@@ -402,7 +1117,8 @@
       "use": {
         "en": "Video editing",
         "ku": "مۆنتاژا ڤیدیۆیێ",
-        "ar": "مونتاج الفيديو"
+        "ar": "مونتاج الفيديو",
+        "de": "Videoschnitt"
       },
       "stars": 3
     },
@@ -411,7 +1127,8 @@
       "use": {
         "en": "Posts & design",
         "ku": "پۆست و دیزاین",
-        "ar": "المنشورات والتصميم"
+        "ar": "المنشورات والتصميم",
+        "de": "Posts & Design"
       },
       "stars": 3
     },
@@ -420,7 +1137,8 @@
       "use": {
         "en": "Photo editing",
         "ku": "دەستکاریا وێنەیان",
-        "ar": "تعديل الصور"
+        "ar": "تعديل الصور",
+        "de": "Bildbearbeitung"
       },
       "stars": 1
     },
@@ -429,7 +1147,8 @@
       "use": {
         "en": "Sheets & reports",
         "ku": "خشتە و ڕاپۆرت",
-        "ar": "الجداول والتقارير"
+        "ar": "الجداول والتقارير",
+        "de": "Tabellen & Berichte"
       },
       "stars": 2
     },
@@ -438,7 +1157,8 @@
       "use": {
         "en": "Presentations",
         "ku": "پێشکێشکرن",
-        "ar": "العروض التقديمية"
+        "ar": "العروض التقديمية",
+        "de": "Präsentationen"
       },
       "stars": 2
     },
@@ -447,44 +1167,110 @@
       "use": {
         "en": "Documents",
         "ku": "بەلگەنامە",
-        "ar": "المستندات"
+        "ar": "المستندات",
+        "de": "Dokumente"
       },
       "stars": 2
     }
   ],
   "languages": [
     {
-      "name": "Kurdish",
-      "level": "Native",
+      "name": {
+        "en": "Kurdish",
+        "ku": "کوردی",
+        "ar": "الكردية",
+        "de": "Kurdisch"
+      },
+      "level": {
+        "en": "Native",
+        "ku": "زمانێ دایکێ",
+        "ar": "اللغة الأم",
+        "de": "Muttersprache"
+      },
       "percent": 100
     },
     {
-      "name": "Persian",
-      "level": "Fluent",
+      "name": {
+        "en": "Persian",
+        "ku": "فارسی",
+        "ar": "الفارسية",
+        "de": "Persisch"
+      },
+      "level": {
+        "en": "Fluent",
+        "ku": "ب ڕەوانی",
+        "ar": "بطلاقة",
+        "de": "Fließend"
+      },
       "percent": 90
     },
     {
-      "name": "Arabic",
-      "level": "Very good",
+      "name": {
+        "en": "Arabic",
+        "ku": "عەرەبی",
+        "ar": "العربية",
+        "de": "Arabisch"
+      },
+      "level": {
+        "en": "Very good",
+        "ku": "گەلەک باش",
+        "ar": "جيد جدًا",
+        "de": "Sehr gut"
+      },
       "percent": 78
     },
     {
-      "name": "English",
-      "level": "Very good",
+      "name": {
+        "en": "English",
+        "ku": "ئینگلیزی",
+        "ar": "الإنجليزية",
+        "de": "Englisch"
+      },
+      "level": {
+        "en": "Very good",
+        "ku": "گەلەک باش",
+        "ar": "جيد جدًا",
+        "de": "Sehr gut"
+      },
       "percent": 78
     },
     {
-      "name": "German",
-      "level": "Learning",
+      "name": {
+        "en": "German",
+        "ku": "ئەلمانی",
+        "ar": "الألمانية",
+        "de": "Deutsch"
+      },
+      "level": {
+        "en": "Learning",
+        "ku": "فێر دبم",
+        "ar": "قيد التعلّم",
+        "de": "Am Lernen"
+      },
       "percent": 30
     }
   ],
   "contact": {
-    "title": "Let's work together",
-    "text": "I am available for marketing, social media, video and hosting work in Duhok and across the Kurdistan Region.",
+    "title": {
+      "en": "Let's work together",
+      "ku": "دا پێکڤە کار بکەین",
+      "ar": "لنعمل معًا",
+      "de": "Lass uns zusammenarbeiten"
+    },
+    "text": {
+      "en": "I am available for marketing, social media, video and hosting work in Duhok and across the Kurdistan Region.",
+      "ku": "ئەز بەردەستم بۆ کارێن مارکێتینگ، سۆشیال میدیا، ڤیدیۆ و پێشکێشکرنێ ل دهۆکێ و سەرانسەری هەرێما کوردستانێ.",
+      "ar": "أنا متاح لأعمال التسويق ووسائل التواصل والفيديو وتقديم الفعاليات في دهوك وفي جميع أنحاء إقليم كوردستان.",
+      "de": "Ich bin verfügbar für Marketing, Social Media, Video und Moderation in Duhok und in der ganzen Region Kurdistan."
+    },
     "email": "Groupkurdish@gmail.com",
     "phone": "+964 750 350 0818",
-    "phoneLabel": "Phone (Korek) / WhatsApp",
+    "phoneLabel": {
+      "en": "Phone (Korek) / WhatsApp",
+      "ku": "تەلەفۆن (کۆڕەک) / واتسئەپ",
+      "ar": "الهاتف (كورك) / واتساب",
+      "de": "Telefon (Korek) / WhatsApp"
+    },
     "whatsapp": "9647503500818",
     "socials": [
       {
@@ -504,7 +1290,12 @@
       },
       {
         "type": "asp",
-        "label": "ASP app",
+        "label": {
+          "en": "ASP app",
+          "ku": "ئەپێ ASP",
+          "ar": "تطبيق ASP",
+          "de": "ASP-App"
+        },
         "url": "https://asp-kurd.github.io/"
       }
     ]

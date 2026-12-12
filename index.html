@@ -336,7 +336,7 @@ body{padding-bottom:calc(160px + env(safe-area-inset-bottom,0px))}
     theme:['Switch light or dark mode','گوهۆڕینا دۆخێ ڕۆناهی و تاری','التبديل بين الوضع الفاتح والداكن']
   };
   function U(k){var r=UI[k];if(!r)return k;return r[LANG==='ku'?1:LANG==='ar'?2:0]}
-  function isL(v){return v&&typeof v==='object'&&!Array.isArray(v)&&('en' in v||'ku' in v||'ar' in v)&&Object.keys(v).every(function(k){return k==='en'||k==='ku'||k==='ar'})}
+  function isL(v){return v&&typeof v==='object'&&!Array.isArray(v)&&('en' in v||'ku' in v||'ar' in v||'de' in v)&&Object.keys(v).every(function(k){return k==='en'||k==='ku'||k==='ar'||k==='de'})}
   function loc(o){if(isL(o))return o[LANG]||o.en||o.ku||o.ar||'';if(Array.isArray(o))return o.map(loc);if(o&&typeof o==='object'){var r={};for(var k in o)r[k]=loc(o[k]);return r}return o}
   var RAW=null;
   function render(raw){
