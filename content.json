@@ -7,7 +7,7 @@
     "name": "Poya Naji",
     "eyebrow": "Marketing & Social Media Specialist · Duhok",
     "lede": "Driving marketing impact through creativity and financial precision. I specialize in full-cycle campaign management, encompassing strategic planning, content design, video editing, and public speaking. Backed by a degree in accounting, I ensure every creative endeavor is tied to strict budget management and tangible results.",
-    "photo": "uploads/img-3054-mw3zf44h.jpeg",
+    "photo": "img/poya-cutout.webp",
     "background": "uploads/img-9987-mw2qohrq.jpeg",
     "status": "Open to new projects",
     "facts": [
@@ -27,7 +27,25 @@
         "value": "B.Acc",
         "label": "Nawroz University"
       }
-    ]
+    ],
+    "role": {
+      "en": "Marketing & Social Media Specialist",
+      "ku": "پسپۆرێ مارکێتینگ و سۆشیال میدیایێ",
+      "ar": "أخصائي تسويق ووسائل التواصل الاجتماعي"
+    },
+    "tagline": {
+      "en": "I plan campaigns, design the posts, edit the videos and host the events that bring people in.",
+      "ku": "ئەز کامپەینان پلان دکەم، پۆستان دیزاین دکەم، ڤیدیۆیان مۆنتاژ دکەم و ئەو ئیڤێنتان پێشکێش دکەم یێن خەلکی دئینن.",
+      "ar": "أخطط للحملات، وأصمم المنشورات، وأحرر الفيديوهات، وأقدّم الفعاليات التي تجذب الناس."
+    },
+    "cv": "files/Poya_Naji_CV.pdf"
+  },
+  "about": {
+    "title": {
+      "en": "Creative work with a clear budget behind it.",
+      "ku": "کارێ داهێنەرانە، ب بودجەیەکا ڕوون ل پشت.",
+      "ar": "عمل إبداعي تقف خلفه ميزانية واضحة."
+    }
   },
   "services": {
     "title": "What I do",
@@ -253,7 +271,7 @@
       "Deutsch",
       "English"
     ],
-    "link": "https://asp-kurd.github.io/",
+    "link": "https://www.asp-poya.com",
     "linkLabel": "Open ASP",
     "videos": [
       {
@@ -376,6 +394,62 @@
     "Negotiation",
     "Financial accounting",
     "Budgeting"
+  ],
+  "tools": [
+    {
+      "name": "CapCut",
+      "use": {
+        "en": "Video editing",
+        "ku": "مۆنتاژا ڤیدیۆیێ",
+        "ar": "مونتاج الفيديو"
+      },
+      "stars": 3
+    },
+    {
+      "name": "Canva",
+      "use": {
+        "en": "Posts & design",
+        "ku": "پۆست و دیزاین",
+        "ar": "المنشورات والتصميم"
+      },
+      "stars": 3
+    },
+    {
+      "name": "Photoshop",
+      "use": {
+        "en": "Photo editing",
+        "ku": "دەستکاریا وێنەیان",
+        "ar": "تعديل الصور"
+      },
+      "stars": 1
+    },
+    {
+      "name": "Excel",
+      "use": {
+        "en": "Sheets & reports",
+        "ku": "خشتە و ڕاپۆرت",
+        "ar": "الجداول والتقارير"
+      },
+      "stars": 2
+    },
+    {
+      "name": "PowerPoint",
+      "use": {
+        "en": "Presentations",
+        "ku": "پێشکێشکرن",
+        "ar": "العروض التقديمية"
+      },
+      "stars": 2
+    },
+    {
+      "name": "Word",
+      "use": {
+        "en": "Documents",
+        "ku": "بەلگەنامە",
+        "ar": "المستندات"
+      },
+      "stars": 2
+    }
   ],
   "languages": [
     {
