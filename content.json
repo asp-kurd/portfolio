@@ -96,7 +96,7 @@
   "about": {
     "title": {
       "en": "Creative work with a clear budget behind it.",
-      "ku": "کارێ داهێنەرانە، ب بودجەیەکا ڕوون ل پشت.",
+      "ku": "کارێ داهێنەرانە، ب پلان و بودجەیەکا ڕوون.",
       "ar": "عمل إبداعي تقف خلفه ميزانية واضحة.",
       "de": "Kreative Arbeit mit einem klaren Budget dahinter."
     }
@@ -198,9 +198,9 @@
         },
         "text": {
           "en": "A weekly prize draw that gives shoppers a reason to come back every week. Every 25,000 IQD purchase earns a coupon for the draw, held each Thursday, with an iPhone Pro Max as the final grand prize.",
-          "ku": "تیرۆپشکەکا حەفتیانە کو هۆکارەکێ ددەتە کڕیاران دا هەر حەفتی ڤەگەڕن. هەر کڕینەکا 25,000 دیناری کۆپۆنەکێ بۆ تیرۆپشکێ ددەت، کو هەر پێنجشەمبیەکێ دهێتە کرن، و خەلاتێ مەزن یێ حەفتیا دوماهیێ iPhone Pro Max ە.",
+          "ku": "تیرۆپشکەکا حەفتیانە کو هۆکارەکێ ددەتە کڕیاران دا هەر حەفتی ڤەگەڕن. هەر کڕینەکا 25,000 دیناری کۆپۆنەکێ بۆ تیرۆپشکێ ددەت، کو هەر پێنجشەمبیەکێ دهێتە کرن، و خەلاتێ مەزن یێ حەفتیا دوماهیێ iPhone Pro Max یە.",
           "ar": "سحب أسبوعي على الجوائز يمنح المتسوقين سببًا للعودة كل أسبوع. كل عملية شراء بقيمة 25,000 دينار تمنح قسيمة للسحب الذي يُجرى كل يوم خميس، والجائزة الكبرى في الأسبوع الأخير هي iPhone Pro Max.",
-          "de": "Eine wöchentliche Verlosung, die Kunden jede Woche einen Grund gibt wiederzukommen. Jeder Einkauf ab 25.000 IQD bringt einen Coupon für die Ziehung am Donnerstag; der Hauptpreis in der letzten Woche ist ein iPhone Pro Max."
+          "de": "Eine wöchentliche Verlosung, die Kunden jede Woche einen Grund gibt, wiederzukommen. Jeder Einkauf ab 25.000 IQD bringt einen Coupon für die Ziehung am Donnerstag; der Hauptpreis in der letzten Woche ist ein iPhone Pro Max."
         },
         "highlight": "25,000 IQD",
         "details": [
@@ -375,7 +375,7 @@
           {
             "en": "Social post",
             "ku": "پۆستێ سۆشیال میدیایێ",
-            "ar": "منشور تواصل",
+            "ar": "منشور على وسائل التواصل",
             "de": "Social-Post"
           }
         ]
@@ -418,7 +418,7 @@
           {
             "en": "Social contest",
             "ku": "پێشبڕکێیا سۆشیال میدیایێ",
-            "ar": "مسابقة على التواصل",
+            "ar": "مسابقة على وسائل التواصل",
             "de": "Social-Gewinnspiel"
           },
           {
@@ -489,7 +489,7 @@
     },
     "intro": {
       "en": "Vertical videos I filmed and edited for Instagram, Facebook and TikTok. Tap a video to play it.",
-      "ku": "ڤیدیۆیێن ستوونی کو من بۆ ئینستاگرام، فەیسبووک و تیکتۆک وێنە گرتین و مۆنتاژ کرین. ل سەر ڤیدیۆیەکێ بدە دا لێ بدەت.",
+      "ku": "ڤیدیۆیێن ستوونی کو من بۆ ئینستاگرام، فەیسبووک و تیکتۆک وێنە گرتین و مۆنتاژ کرین. ل سەر ڤیدیۆیەکێ بدە دا دەست پێ بکەت.",
       "ar": "فيديوهات عمودية صوّرتها وحررتها لإنستغرام وفيسبوك وتيك توك. اضغط على أي فيديو لتشغيله.",
       "de": "Hochformat-Videos, die ich für Instagram, Facebook und TikTok gedreht und geschnitten habe. Tippe auf ein Video, um es abzuspielen."
     },
@@ -588,7 +588,7 @@
             "title": {
               "en": "Halloween teaser",
               "ku": "تیزەرێ هالۆوینێ",
-              "ar": "تشويقي الهالوين",
+              "ar": "الإعلان التشويقي للهالوين",
               "de": "Halloween-Teaser"
             },
             "duration": "0:18",
@@ -681,9 +681,9 @@
       },
       {
         "en": "ASP is live on the web and works on any phone: open it and add it to the home screen like an app. I launched it on TikTok in November 2026.",
-        "ku": "ASP ل سەر وێبێ بەردەستە و ل سەر هەر مۆبایلەکێ کار دکەت: ڤەکە و وەک ئەپەکێ زێدە بکە سەر شاشا سەرەکی. من ل مەها نۆڤەمبەرا 2026 ل سەر تیکتۆکێ بەلاڤ کر.",
+        "ku": "ASP ل سەر وێبێ بەردەستە و ل سەر هەر مۆبایلەکێ کار دکەت: ڤەکە و وەک ئەپەکێ زێدە بکە سەر شاشا سەرەکی. من ل مەها نۆڤەمبەرا 2026ێ ل سەر تیکتۆکێ ناساند.",
         "ar": "ASP متاح على الويب ويعمل على أي هاتف: افتحه وأضفه إلى الشاشة الرئيسية كتطبيق. أطلقته على تيك توك في نوفمبر 2026.",
-        "de": "ASP ist online und läuft auf jedem Handy: einfach öffnen und wie eine App zum Startbildschirm hinzufügen. Gestartet habe ich sie im November 2026 auf TikTok."
+        "de": "ASP ist online und läuft auf jedem Handy: einfach öffnen und wie eine App zum Startbildschirm hinzufügen. Im November 2026 habe ich sie auf TikTok vorgestellt."
       }
     ],
     "image": "img/asp-app.jpg",
@@ -719,7 +719,7 @@
         "title": {
           "en": "Trailer",
           "ku": "تریلەر",
-          "ar": "الإعلان",
+          "ar": "العرض الدعائي",
           "de": "Trailer"
         },
         "duration": "0:39",
@@ -843,7 +843,7 @@
         },
         "text": {
           "en": "A public offers page that shoppers open by scanning a QR code in the mall, with a private editor so I can update offers myself.",
-          "ku": "پەیجەکا گشتیا ئۆفەران کو کڕیار ب سکانکرنا QR کۆدەکی ل مۆلی ڤەدکەن، دگەل پەیجەکا تایبەت بۆ دەستکاریێ دا ئەز ب خۆ ئۆفەران نوو بکەم.",
+          "ku": "پەیجەکا گشتی یا ئۆفەران کو کڕیار ب سکانکرنا QR کۆدەکی ل مۆلی ڤەدکەن، دگەل پەیجەکا تایبەت بۆ دەستکاریێ دا ئەز ب خۆ ئۆفەران نوو بکەم.",
           "ar": "صفحة عروض عامة يفتحها المتسوقون بمسح رمز QR في المول، مع محرر خاص لأحدّث العروض بنفسي.",
           "de": "Eine öffentliche Angebotsseite, die Kunden per QR-Code in der Mall öffnen, mit einem privaten Editor, damit ich die Angebote selbst aktualisieren kann."
         },
@@ -886,7 +886,7 @@
         },
         "text": {
           "en": "An interactive map of every booth at the New Year bazaar across the ground, first and second floors. Each booth shows the tenant, shop name, phone and status (permit granted, booked or free), with rent tracked in dollars.",
-          "ku": "نەخشەیەکا ئینتەراکتیڤ بۆ هەمی دوکانێن بازارا سەری سالێ ل نهۆما ئەردی، ئێکێ و دووێ. هەر دوکانەک ناڤێ کرێچی، ناڤێ دوکانێ، ژمارا تەلەفۆنێ و ڕەوشێ نیشان ددەت (مۆڵەت هاتیە دان، هاتیە گرتن یان ڤالایە)، و کرێ ب دۆلاران دهێتە تۆمارکرن.",
+          "ku": "نەخشەیەکا ئینتەراکتیڤ بۆ هەمی دوکانێن بازارا سەری سالێ ل نهۆمێن ئەردی، ئێکێ و دووێ. هەر دوکانەک ناڤێ کرێچی، ناڤێ دوکانێ، ژمارا تەلەفۆنێ و ڕەوشێ نیشان ددەت (مۆلەت هاتیە دان، هاتیە گرتن یان ڤالایە)، و کرێ ب دۆلاران دهێتە تۆمارکرن.",
           "ar": "خريطة تفاعلية لكل أجنحة بازار رأس السنة في الطابق الأرضي والأول والثاني. يعرض كل جناح المستأجر واسم المحل والهاتف والحالة (مُنح التصريح، أو محجوز، أو شاغر)، مع تتبّع الإيجار بالدولار.",
           "de": "Ein interaktiver Plan aller Stände des Neujahrsbasars im Erdgeschoss, im ersten und im zweiten Stock. Jeder Stand zeigt Mieter, Shopname, Telefon und Status (genehmigt, gebucht oder frei), die Miete wird in Dollar erfasst."
         },
@@ -985,7 +985,7 @@
       "points": [
         {
           "en": "Manage the mall's social media and create content that grows brand visibility.",
-          "ku": "بڕێڤەبرنا سۆشیال میدیایا مۆلی و دروستکرنا ناڤەرۆکێ بۆ زێدەکرنا ناسینا براندی.",
+          "ku": "بڕێڤەبرنا سۆشیال میدیایا مۆلی و دروستکرنا ناڤەرۆکێ بۆ زێدەکرنا دیاربوونا براندی.",
           "ar": "إدارة وسائل التواصل الاجتماعي للمول وصناعة محتوى يعزز حضور العلامة التجارية.",
           "de": "Betreuung der Social-Media-Kanäle der Mall und Content, der die Marke sichtbarer macht."
         },
@@ -1245,7 +1245,7 @@
         "en": "Learning",
         "ku": "فێر دبم",
         "ar": "قيد التعلّم",
-        "de": "Am Lernen"
+        "de": "Lerne gerade"
       },
       "percent": 30
     }
