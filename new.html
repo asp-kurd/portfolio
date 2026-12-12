@@ -488,7 +488,7 @@ footer{border-top:1px solid #18181C;background:var(--black);padding-block:48px 2
       '</div><div class="stage">'+
       '<svg class="swoosh" viewBox="0 0 600 600" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#7A0814"/><stop offset=".55" stop-color="#E3122B"/><stop offset="1" stop-color="#FF4D5E"/></linearGradient></defs><path d="M-20 640 C 150 440, 330 270, 640 205" fill="none" stroke="url(#sw)" stroke-width="22" stroke-linecap="round"/></svg>'+
       '<div class="ring"></div>'+
-      (p.photo?'<img class="photo" src="'+esc(p.photo)+'" alt="'+esc(p.name)+'" width="900" height="1149">':'')+
+      ((p.cutout||p.photo)?'<img class="photo" src="'+esc(p.cutout||p.photo)+'" alt="'+esc(p.name)+'" width="900" height="1149">':'')+
       (exp?'<div class="badge"><b class="ltr">'+esc(exp.value)+'</b><small>'+esc(exp.label)+'</small><i></i></div>':'')+
       (p.status?'<div class="status">'+esc(p.status)+'</div>':'')+
       '</div></div>';
