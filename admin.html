@@ -299,7 +299,9 @@ function shrinkImage(file){
       if(s===1&&file.size<900000){URL.revokeObjectURL(url);res(file);return}
       var c=document.createElement('canvas');c.width=Math.round(w*s);c.height=Math.round(h*s);
       c.getContext('2d').drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(url);
-      c.toBlob(function(b){res(b?new File([b],file.name.replace(/\.[^.]+$/,'')+'.jpg',{type:'image/jpeg'}):file)},'image/jpeg',.85);
+      // PNG/WebP may have a transparent background: keep it (WebP, or PNG where the browser cannot make WebP)
+      var keepAlpha=/^image\/(png|webp)/.test(file.type),want=keepAlpha?'image/webp':'image/jpeg';
+      c.toBlob(function(b){if(!b){res(file);return}var t=b.type||want,ext=t==='image/webp'?'.webp':t==='image/png'?'.png':'.jpg';res(new File([b],file.name.replace(/\.[^.]+$/,'')+ext,{type:t}))},want,keepAlpha?.9:.85);
     };
     img.onerror=function(){URL.revokeObjectURL(url);res(file)};
     img.src=url;
