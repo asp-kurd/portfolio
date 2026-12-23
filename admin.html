@@ -57,6 +57,8 @@ textarea{min-height:96px;resize:vertical}
 .item>summary{list-style:none;display:flex;align-items:center;gap:8px;padding:10px 12px;cursor:pointer;font-weight:600}
 .item>summary::-webkit-details-marker{display:none}
 .item>summary .t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;unicode-bidi:plaintext}
+.item{scroll-margin-top:130px}
+.item>summary .th{width:40px;height:40px;object-fit:cover;border-radius:7px;flex-shrink:0;background:#1b1b20}
 .item>summary .chev{transition:transform .2s;color:var(--muted)}
 .item[open]>summary .chev{transform:rotate(-90deg)}
 .item .inner{padding:4px 12px 12px}
@@ -139,12 +141,12 @@ textarea{min-height:96px;resize:vertical}
 var API=window.GH_API||'https://api.github.com';
 var LS='portfolio-admin';
 var cfg={repo:'',token:''},branch='main';
-var data=null,saved='',pending={}; // pending: path -> {file, url}
+var loadedTxt='',data=null,saved='',pending={}; // pending: path -> {file, url}
 var tab=0;
 
 var TABS=[
   {t:'ناساندن',k:['profile','about','site']},
-  {t:'خزمەت',k:['services']},
+  {t:'خزمەت',k:['services','process']},
   {t:'کەمپین',k:['campaigns']},
   {t:'ڤیدیۆ',k:['videos']},
   {t:'ASP',k:['asp']},
@@ -155,16 +157,18 @@ var TABS=[
 ];
 var L={
   site:'گووگل و شاندنا لینکی',profile:'ناساندنا تە',services:'خزمەتگوزاری',campaigns:'کەمپین',videos:'ڤیدیۆ',asp:'ASP',web:'سیستەم و سایت',
-  about:'دەربارەی من',tools:'پرۆگرام (Tools)',use:'بۆ چ ب کار دئینی',stars:'ئاست: 1 سەرەتایی، 2 باش، 3 پێشکەفتی',role:'کارێ تە (ل بن ناڤی)',tagline:'نڤیسینا کورت ل سەرێ سایتی',cv:'فایلا CV (PDF)',experience:'ئەزموونا کاری',education:'خواندن',skills:'شیان (Skills)',languages:'زمان',contact:'پەیوەندی',
+  process:'چەوا کار دکەم (گاڤ ب گاڤ)',results:'ئەنجام و ژمارە (وەکی ژمارا پشکداران)',about:'دەربارەی من',tools:'پرۆگرام (Tools)',use:'بۆ چ ب کار دئینی',stars:'ئاست: 1 سەرەتایی، 2 باش، 3 پێشکەفتی',role:'کارێ تە (ل بن ناڤی)',tagline:'نڤیسینا کورت ل سەرێ سایتی',cv:'فایلا CV (PDF)',experience:'ئەزموونا کاری',education:'خواندن',skills:'شیان (Skills)',languages:'زمان',contact:'پەیوەندی',
   title:'سەرناڤ',description:'وەسف',name:'ناڤ',eyebrow:'نڤیسینا بچووک ل سەری',lede:'نڤیسینا ناساندنێ',photo:'وێنەیێ تە',cutout:'وێنەیێ تە بێ پاشخان (بۆ دیزاینا نوو)',background:'وێنەیێ پاشبنەمایێ (Background) ل سەرێ سایتی',status:'ڕەوش (وەکی Open to new projects)',
   facts:'ژمارە (ل بن ناساندنێ)',value:'ژمارە',label:'ناڤ',items:'لیست',text:'نڤیسین',intro:'نڤیسینا ناساندنێ',
   featured:'کەمپینا سەرەکی (ب مەزنی نیشان بدە)',wide:'پانتر نیشان بدە',highlight:'ژمارا مەزن (وەکی 25,000 IQD)',details:'هوورگلی',images:'وێنە',
-  src:'فایل',alt:'وەسفا وێنەیێ (ب ئینگلیزی)',tags:'تاگ',groups:'کۆمێن ڤیدیۆیان',duration:'درێژاهی (وەکی 0:24)',poster:'وێنەیێ سەر ڤیدیۆیێ',
+  src:'فایل',alt:'نڤیسین ل بن وێنەی',tags:'تاگ',groups:'کۆمێن ڤیدیۆیان',duration:'درێژاهی (وەکی 0:24)',poster:'وێنەیێ سەر ڤیدیۆیێ',
   paragraphs:'پاراگراف',note:'تێبینی (ب ڕەنگێ زەر)',image:'وێنە',link:'لینک',linkLabel:'نڤیسینا دوگمێ',kind:'جۆر',when:'دەم (وەکی 2023 – Now)',where:'جهـ',points:'خال',
   detail:'هوورگلی',level:'ئاست',percent:'ڕێژە ٪ (0 – 100)',email:'ئیمەیل',phone:'ژمارا تەلەفۆنێ',phoneLabel:'ناڤێ ژمارێ',
   whatsapp:'ژمارا واتسئەپێ (ب تنێ ژمارە، وەکی 9647503500818)',socials:'تۆڕێن جڤاکی',type:'جۆر',url:'لینک'
 };
 var HINT={
+  alt:'دەمێ وێنە مەزن دبیت، ئەڤ نڤیسینە ل بن دیار دبیت.',
+  results:'هەتا تو ژمارەیەکێ نەنڤیسی، ئەڤ بەشە ل سەر سایتی دیار نابیت.',
   featured:'ب تنێ ئێک کەمپین بکە سەرەکی.',
   photo:'وێنەیەکێ ستوونی (4:5) باشترە.',
   background:'وێنەیەکێ پان (ئاسۆیی) باشترە، وەکی وێنەیێ مۆلێ. ڕەنگەکێ شین یێ تاری دێ ل سەر هێت دا نڤیسین ب ڕۆناهی دیار ببیت. ئەگەر ڤالا بیت، ڕەنگێ شین دێ مینیت.',
@@ -180,8 +184,10 @@ function L3(en){return {en:en||'',ku:'',ar:'',de:''}}
 var T={
   'profile.facts':{value:'',label:L3()},
   'services.items':{title:L3(),text:L3()},
-  'campaigns.items':{featured:false,wide:false,eyebrow:L3(),title:L3(),text:L3(),highlight:'',details:[],images:[{src:'',alt:L3()}],tags:[]},
+  'campaigns.items':{featured:false,wide:false,eyebrow:L3(),title:L3(),text:L3(),highlight:'',details:[],results:[],images:[{src:'',alt:L3()}],tags:[]},
   'campaigns.items.*.details':{label:L3(),value:L3()},
+  'campaigns.items.*.results':{value:'',label:{en:'participants',ku:'پشکدار',ar:'مشارك',de:'Teilnehmende'}},
+  'process.items':{title:L3(),text:L3()},
   'campaigns.items.*.images':{src:'',alt:L3()},
   'videos.groups':{title:L3(),text:L3(),items:[{title:L3(),duration:'',src:'',poster:''}]},
   'videos.groups.*.items':{title:L3(),duration:'',src:'',poster:''},
@@ -209,7 +215,7 @@ function langField(p,v,long){
   return box;
 }
 function isLongPath(p){var k=p[p.length-1];return !!(LONG[k]||(typeof k==='number'&&LONGLIST[p[p.length-2]]))}
-var ADD={facts:'ژمارەکێ',items:'دانەیەکێ',details:'هێلەکێ',images:'وێنەیەکێ',tags:'تاگەکێ',groups:'کۆمەکێ',videos:'ڤیدیۆیەکێ',paragraphs:'پاراگرافەکێ',
+var ADD={facts:'ژمارەکێ',results:'ژمارەکێ',items:'دانەیەکێ',details:'هێلەکێ',images:'وێنەیەکێ',tags:'تاگەکێ',groups:'کۆمەکێ',videos:'ڤیدیۆیەکێ',paragraphs:'پاراگرافەکێ',
   languages:'زمانەکێ',experience:'کارەکێ',points:'خالەکێ',education:'خواندنەکێ',skills:'شیانەکێ',tools:'پرۆگرامەکێ',socials:'لینکەکێ'};
 
 function $(id){return document.getElementById(id)}
@@ -251,7 +257,7 @@ function load(){
   return gh('/repos/'+cfg.repo).then(function(r){branch=r.default_branch||'main';
     return gh('/repos/'+cfg.repo+'/contents/content.json?ref='+encodeURIComponent(branch),{raw:true});
   }).then(function(txt){
-    data=JSON.parse(txt);saved=JSON.stringify(data);pending={};
+    loadedTxt=txt;data=JSON.parse(txt);saved=JSON.stringify(data);pending={};
     $('login').hidden=true;$('app').hidden=false;busy();drawTabs();draw();changed();
   });
 }
@@ -259,8 +265,11 @@ function load(){
 function save(){
   var files=Object.keys(pending);
   busy('پاشەکەفت دبیت…',files.length?'فایل دهێنە ئەپلۆدکرن، هەتا ب دوماهی دهێت پەڕێ نەگرە.':'');
-  var head,baseTree,tree=[];
-  return gh('/repos/'+cfg.repo+'/git/ref/heads/'+encodeURIComponent(branch)).then(function(r){
+  var head,baseTree,tree=[],json='';
+  // never overwrite a change that was made somewhere else since this page was opened
+  return gh('/repos/'+cfg.repo+'/contents/content.json?ref='+encodeURIComponent(branch),{raw:true}).then(function(now){
+    if(now!==loadedTxt){var e=new Error('changed');e.status=409;throw e}
+    return gh('/repos/'+cfg.repo+'/git/ref/heads/'+encodeURIComponent(branch))}).then(function(r){
     head=r.object.sha;return gh('/repos/'+cfg.repo+'/git/commits/'+head);
   }).then(function(c){
     baseTree=c.tree.sha;
@@ -272,7 +281,7 @@ function save(){
     })});
     return chain;
   }).then(function(){
-    var json=JSON.stringify(data,null,2)+'\n';
+    json=JSON.stringify(data,null,2)+'\n';
     return gh('/repos/'+cfg.repo+'/git/blobs',{method:'POST',body:{content:b64utf8(json),encoding:'base64'}});
   }).then(function(bl){
     tree.push({path:'content.json',mode:'100644',type:'blob',sha:bl.sha});
@@ -283,13 +292,14 @@ function save(){
     return gh('/repos/'+cfg.repo+'/git/refs/heads/'+encodeURIComponent(branch),{method:'PATCH',body:{sha:c.sha}});
   }).then(function(){
     Object.keys(pending).forEach(function(p){try{URL.revokeObjectURL(pending[p].url)}catch(e){}});
-    pending={};saved=JSON.stringify(data);busy();draw();changed();
+    pending={};loadedTxt=json;saved=JSON.stringify(data);busy();draw();changed();
     toast('پاشەکەفت بوو ✓ سایت د ناڤبەرا ١ خولەکێ دا دێ هێتە نووکرن.','ok');
   }).catch(function(e){busy();toast(errText(e),'bad')});
 }
 
 /* ---------- uploads ---------- */
-function safeName(n){var m=n.toLowerCase().match(/\.([a-z0-9]+)$/),ext=m?m[1]:'bin';var base=n.replace(/\.[^.]+$/,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'file';return base+'-'+Date.now().toString(36)+'.'+ext}
+var nameNo=0;
+function safeName(n){var m=n.toLowerCase().match(/\.([a-z0-9]+)$/),ext=m?m[1]:'bin';var base=n.replace(/\.[^.]+$/,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'file';return base+'-'+Date.now().toString(36)+(++nameNo).toString(36)+'.'+ext}
 function shrinkImage(file){
   return new Promise(function(res){
     if(!/^image\/(jpeg|png|webp|heic|heif)/.test(file.type)){res(file);return}
@@ -334,14 +344,17 @@ function drawTabs(){
   TABS.forEach(function(t,i){n.appendChild(el('button',{class:'tab',role:'tab','aria-selected':String(i===tab),text:t.t,onclick:function(){tab=i;drawTabs();draw();scrollTo(0,0)}}))});
 }
 function draw(){
-  var m=$('editor');m.innerHTML='';
+  // keep what was open, open after redrawing
+  var m=$('editor'),was={},y=window.scrollY;m.querySelectorAll('details[open]').forEach(function(d){was[d.dataset.p]=1});m.innerHTML='';
   TABS[tab].k.forEach(function(k){
     if(data[k]===undefined)return;
     var g=el('section',{class:'group'},[el('h2',{text:L[k]||k})]);
     g.appendChild(node([k],data[k],true));
     m.appendChild(g);
   });
+  m.querySelectorAll('details').forEach(function(d){if(was[d.dataset.p])d.open=true});window.scrollTo(0,y);
 }
+function openItem(p){var k=JSON.stringify(p);$('editor').querySelectorAll('details').forEach(function(d){if(d.dataset.p!==k)return;for(var n=d;n&&n.id!=='editor';n=n.parentNode)if(n.tagName==='DETAILS')n.open=true;d.scrollIntoView({block:'start'})})}
 function label(k){return L[k]||k}
 function summaryText(v,i){
   if(isL(v))return sL(v)||('#'+(i+1));
@@ -364,7 +377,7 @@ function fieldFor(p,v){
   var k=p[p.length-1],id='f'+Math.random().toString(36).slice(2);
   if(isL(v)){var lf=el('div',{class:'field'});if(typeof k==='string')lf.appendChild(el('div',{class:'lab',text:label(k)}));lf.appendChild(langField(p,v,isLongPath(p)));if(HINT[k])lf.appendChild(el('p',{class:'hint',text:HINT[k]}));return lf}
   if(Array.isArray(v)||(v&&typeof v==='object')){
-    var f=el('div',{class:'field'},[el('div',{class:'lab',text:label(k)})]);f.appendChild(node(p,v));return f;
+    var f=el('div',{class:'field'},[el('div',{class:'lab',text:label(k)})]);f.appendChild(node(p,v));if(HINT[k])f.appendChild(el('p',{class:'hint',text:HINT[k]}));return f;
   }
   if(typeof v==='boolean'){
     var cb=el('input',{type:'checkbox',id:id});cb.checked=v;cb.onchange=function(){set(p,cb.checked)};
@@ -448,19 +461,34 @@ function arrayNode(p,arr,top){
       else {f.appendChild(tools);list.appendChild(f)}
     } else {
       var d=el('details',{class:'item'});d.dataset.p=JSON.stringify(ip);
-      d.appendChild(el('summary',{},[el('span',{class:'chev',text:'‹'}),el('span',{class:'t',text:summaryText(v,i)}),tools]));
+      var th=thumbOf(v);d.appendChild(el('summary',{},[el('span',{class:'chev',text:'‹'})].concat(th?[el('img',{class:'th',src:srcOf(th),alt:''})]:[]).concat([el('span',{class:'t',text:summaryText(v,i)}),tools])));
       var inner=el('div',{class:'inner'});inner.appendChild(node(ip,v));d.appendChild(inner);
       list.appendChild(d);
     }
   });
   box.appendChild(list);
+  if(k==='images'){
+    var many=el('input',{type:'file',accept:'image/*',multiple:'',hidden:''});
+    many.onchange=function(){
+      var fs=[].slice.call(many.files||[]).filter(function(f){return f.size<=45*1024*1024});many.value='';if(!fs.length)return;
+      Promise.all(fs.map(shrinkImage)).then(function(done){
+        done.forEach(function(sf){arr.push({src:addPending(sf,'uploads'),alt:L3()})});changed();draw();
+        openItem(p.concat(arr.length-done.length));
+        toast(done.length===1?'وێنە هاتە زێدەکرن. نڤیسینا وی بنڤیسە، پاشی پاشەکەفت بکە.':done.length+' وێنە هاتنە زێدەکرن. نڤیسینێن وان بنڤیسە، پاشی پاشەکەفت بکە.');
+      });
+    };
+    box.appendChild(many);
+    box.appendChild(el('button',{class:'btn line small add',type:'button',text:'+ وێنەیان زێدە بکە',onclick:function(){many.click()}}));
+    return box;
+  }
   box.appendChild(el('button',{class:'btn line small add',type:'button',text:'+ '+(ADD[k]||'دانەیەکێ')+' زێدە بکە',onclick:function(){
     var t=T[pathKey(p)];var nv=t!==undefined?clone(t):langList?L3():(arr.length&&typeof arr[0]==='object'?blank(arr[0]):'');
     arr.push(nv);changed();draw();
-    var all=$('editor').querySelectorAll('details');if(!simple&&all.length){var last=null;all.forEach(function(d){if(d.dataset.p===JSON.stringify(p.concat(arr.length-1)))last=d});if(last){last.open=true;last.scrollIntoView({block:'center'})}}
+    if(!simple)openItem(p.concat(arr.length-1));
   }}));
   return box;
 }
+function thumbOf(v){if(!v||typeof v!=='object')return '';var s=v.poster||v.src||(Array.isArray(v.images)&&v.images[0]&&v.images[0].src)||'';return /\.(jpe?g|png|webp|gif|heic|heif)$/i.test(s)?s:''}
 function blank(o){if(Array.isArray(o))return[];if(o&&typeof o==='object'){var r={};for(var k in o)r[k]=blank(o[k]);return r}return typeof o==='boolean'?false:typeof o==='number'?0:''}
 function move(p,i,d){var a=get(p),j=i+d;if(j<0||j>=a.length)return;var t=a[i];a[i]=a[j];a[j]=t;changed();draw()}
 

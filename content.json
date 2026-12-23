@@ -167,6 +167,72 @@
       }
     ]
   },
+  "process": {
+    "title": {
+      "en": "How I work",
+      "ku": "چەوا کار دکەم",
+      "ar": "كيف أعمل",
+      "de": "So arbeite ich"
+    },
+    "items": [
+      {
+        "title": {
+          "en": "Plan",
+          "ku": "پلان",
+          "ar": "التخطيط",
+          "de": "Planen"
+        },
+        "text": {
+          "en": "Goal, audience and budget are settled before anything is designed.",
+          "ku": "ئارمانج، خەلک و بودجە بەری هەر دیزاینەکێ دهێنە دیارکرن.",
+          "ar": "أحدد الهدف والجمهور والميزانية قبل أي تصميم.",
+          "de": "Ziel, Publikum und Budget stehen fest, bevor etwas gestaltet wird."
+        }
+      },
+      {
+        "title": {
+          "en": "Create",
+          "ku": "دروستکرن",
+          "ar": "التنفيذ",
+          "de": "Gestalten"
+        },
+        "text": {
+          "en": "Posters, videos and texts are made in one style.",
+          "ku": "پۆستەر، ڤیدیۆ و نڤیسین ب ئێک شێواز دهێنە دروستکرن.",
+          "ar": "ملصقات وفيديوهات ونصوص بأسلوب واحد.",
+          "de": "Plakate, Videos und Texte entstehen in einem Stil."
+        }
+      },
+      {
+        "title": {
+          "en": "Publish",
+          "ku": "بەلاڤکرن",
+          "ar": "النشر",
+          "de": "Veröffentlichen"
+        },
+        "text": {
+          "en": "The campaign goes out on social media, and I host the event on stage.",
+          "ku": "کامپەین ل سۆشیال میدیایێ بەلاڤ دبیت، و ئەز ئیڤێنتێ ل سەر شانۆیێ پێشکێش دکەم.",
+          "ar": "تُنشر الحملة على وسائل التواصل، وأقدّم الفعالية على المسرح.",
+          "de": "Die Kampagne geht online, und ich moderiere das Event auf der Bühne."
+        }
+      },
+      {
+        "title": {
+          "en": "Review",
+          "ku": "ئەنجام",
+          "ar": "المراجعة",
+          "de": "Auswerten"
+        },
+        "text": {
+          "en": "I compare the outcome with the goal and the budget.",
+          "ku": "ئەنجامان دگەل ئارمانج و بودجەیێ بەراورد دکەم.",
+          "ar": "أقارن النتائج بالهدف والميزانية.",
+          "de": "Ich vergleiche das Ergebnis mit Ziel und Budget."
+        }
+      }
+    ]
+  },
   "campaigns": {
     "title": {
       "en": "Campaigns for Family Mall Duhok",
@@ -277,7 +343,8 @@
             "ar": "وسائل التواصل",
             "de": "Social Media"
           }
-        ]
+        ],
+        "results": []
       },
       {
         "featured": false,
@@ -335,7 +402,8 @@
             "ar": "حملة العلامة التجارية",
             "de": "Markenkampagne"
           }
-        ]
+        ],
+        "results": []
       },
       {
         "featured": false,
@@ -378,7 +446,8 @@
             "ar": "منشور على وسائل التواصل",
             "de": "Social-Post"
           }
-        ]
+        ],
+        "results": []
       },
       {
         "featured": false,
@@ -427,7 +496,8 @@
             "ar": "التفاعل",
             "de": "Interaktion"
           }
-        ]
+        ],
+        "results": []
       },
       {
         "featured": false,
@@ -476,7 +546,8 @@
             "ar": "قسيمة",
             "de": "Gutschein"
           }
-        ]
+        ],
+        "results": []
       }
     ]
   },
@@ -785,7 +856,53 @@
     },
     "items": [
       {
-        "image": "",
+        "images": [
+          {
+            "src": "img/systems/raffle-dashboard.jpg",
+            "alt": {
+              "en": "Dashboard with totals and charts",
+              "ku": "داشبۆرد ب کۆم و چارتان",
+              "ar": "لوحة المتابعة مع المجاميع والرسوم البيانية",
+              "de": "Übersicht mit Summen und Diagrammen"
+            }
+          },
+          {
+            "src": "img/systems/raffle-cashier.jpg",
+            "alt": {
+              "en": "Cashier screen: register a shopper and print the coupon",
+              "ku": "شاشا کاشێری: تۆمارکرنا کڕیاری و چاپکرنا کۆپۆنێ",
+              "ar": "شاشة الكاشير: تسجيل المتسوق وطباعة القسيمة",
+              "de": "Kassenansicht: Kunden erfassen und Coupon drucken"
+            }
+          },
+          {
+            "src": "img/systems/raffle-data.jpg",
+            "alt": {
+              "en": "All records with search and filters",
+              "ku": "هەمی تۆمار دگەل لێگەڕیانێ و فلتەران",
+              "ar": "كل السجلات مع البحث والتصفية",
+              "de": "Alle Einträge mit Suche und Filtern"
+            }
+          },
+          {
+            "src": "img/systems/raffle-reports.jpg",
+            "alt": {
+              "en": "Reports as PDF, Excel or Word",
+              "ku": "ڕاپۆرت ب PDF، Excel یان Word",
+              "ar": "تقارير PDF أو Excel أو Word",
+              "de": "Berichte als PDF, Excel oder Word"
+            }
+          },
+          {
+            "src": "img/systems/raffle-settings.jpg",
+            "alt": {
+              "en": "Campaign settings",
+              "ku": "ڕێکخستنێن کامپەینێ",
+              "ar": "إعدادات الحملة",
+              "de": "Kampagneneinstellungen"
+            }
+          }
+        ],
         "kind": {
           "en": "System · Family Mall Duhok",
           "ku": "سیستەم · فامیلی مۆل دهۆک",
@@ -825,10 +942,26 @@
             "ar": "التقارير",
             "de": "Berichte"
           }
-        ]
+        ],
+        "note": {
+          "en": "The pictures show sample data, not real customers.",
+          "ku": "داتایێن د وێنەیان دا نموونەنە، یێن کڕیارێن ڕاستی نینن.",
+          "ar": "تعرض الصور بيانات تجريبية وليست لعملاء حقيقيين.",
+          "de": "Die Bilder zeigen Beispieldaten, keine echten Kunden."
+        }
       },
       {
-        "image": "",
+        "images": [
+          {
+            "src": "img/systems/offers-home.jpg",
+            "alt": {
+              "en": "The offers page on a phone",
+              "ku": "پەیجا ئۆفەران ل سەر مۆبایلێ",
+              "ar": "صفحة العروض على الهاتف",
+              "de": "Die Angebotsseite auf dem Handy"
+            }
+          }
+        ],
         "kind": {
           "en": "Website · Family Mall Duhok",
           "ku": "سایت · فامیلی مۆل دهۆک",
@@ -871,7 +1004,44 @@
         ]
       },
       {
-        "image": "",
+        "images": [
+          {
+            "src": "img/systems/bazaar-map.jpg",
+            "alt": {
+              "en": "Map of the booths by floor and status",
+              "ku": "نەخشەیا دوکانان ل گۆر نهۆم و ڕەوشێ",
+              "ar": "خريطة الأجنحة حسب الطابق والحالة",
+              "de": "Plan der Stände nach Etage und Status"
+            }
+          },
+          {
+            "src": "img/systems/bazaar-dashboard.jpg",
+            "alt": {
+              "en": "Dashboard with occupancy and rent",
+              "ku": "داشبۆرد ب ڕێژەیا گرتنێ و کرێ",
+              "ar": "لوحة المتابعة مع الإشغال والإيجار",
+              "de": "Übersicht mit Belegung und Miete"
+            }
+          },
+          {
+            "src": "img/systems/bazaar-data.jpg",
+            "alt": {
+              "en": "Booth list",
+              "ku": "لیستا دوکانان",
+              "ar": "قائمة الأجنحة",
+              "de": "Liste der Stände"
+            }
+          },
+          {
+            "src": "img/systems/bazaar-reports.jpg",
+            "alt": {
+              "en": "Report for export",
+              "ku": "ڕاپۆرت بۆ دەرئێخستنێ",
+              "ar": "تقرير للتصدير",
+              "de": "Bericht zum Exportieren"
+            }
+          }
+        ],
         "kind": {
           "en": "System · Family Mall Duhok",
           "ku": "سیستەم · فامیلی مۆل دهۆک",
@@ -916,10 +1086,16 @@
             "ar": "فعاليات",
             "de": "Events"
           }
-        ]
+        ],
+        "note": {
+          "en": "The pictures show sample data, not real customers.",
+          "ku": "داتایێن د وێنەیان دا نموونەنە، یێن کڕیارێن ڕاستی نینن.",
+          "ar": "تعرض الصور بيانات تجريبية وليست لعملاء حقيقيين.",
+          "de": "Die Bilder zeigen Beispieldaten, keine echten Kunden."
+        }
       },
       {
-        "image": "",
+        "images": [],
         "kind": {
           "en": "Web tool",
           "ku": "ئامیرێ وێبێ",
